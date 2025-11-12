@@ -1,0 +1,5602 @@
+[
+    {
+        "id_homework": "HW001",
+        "nama_tugas": "Keamanan Informasi – Tugas 51",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2024-02-03 22:13:00",
+        "tanggal_dibuat": "2024-02-05 18:20:00"
+    },
+    {
+        "id_homework": "HW002",
+        "nama_tugas": "Jaringan Komputer – Tugas 42",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2023-02-02 08:45:00",
+        "tanggal_dibuat": "2023-04-05 22:57:00"
+    },
+    {
+        "id_homework": "HW003",
+        "nama_tugas": "Pemrograman Mobile – Tugas 37",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2025-02-22 19:08:00",
+        "tanggal_dibuat": "2023-12-14 11:40:00"
+    },
+    {
+        "id_homework": "HW004",
+        "nama_tugas": "Pemrograman Web – Tugas 55",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2025-08-15 13:16:00",
+        "tanggal_dibuat": "2024-11-12 22:28:00"
+    },
+    {
+        "id_homework": "HW005",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 51",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2024-10-16 14:45:00",
+        "tanggal_dibuat": "2024-06-03 22:39:00"
+    },
+    {
+        "id_homework": "HW006",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 56",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2025-12-30 16:06:00",
+        "tanggal_dibuat": "2025-08-18 19:05:00"
+    },
+    {
+        "id_homework": "HW007",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 4",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2024-12-29 15:12:00",
+        "tanggal_dibuat": "2025-12-14 20:28:00"
+    },
+    {
+        "id_homework": "HW008",
+        "nama_tugas": "Keamanan Informasi – Tugas 33",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-10-22 21:31:00",
+        "tanggal_dibuat": "2024-09-09 18:04:00"
+    },
+    {
+        "id_homework": "HW009",
+        "nama_tugas": "Jaringan Komputer – Tugas 15",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2025-11-22 21:18:00",
+        "tanggal_dibuat": "2024-10-28 13:10:00"
+    },
+    {
+        "id_homework": "HW010",
+        "nama_tugas": "Pemrograman Mobile – Tugas 49",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2023-05-29 21:26:00",
+        "tanggal_dibuat": "2024-01-07 14:06:00"
+    },
+    {
+        "id_homework": "HW011",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 75",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2023-04-21 14:40:00",
+        "tanggal_dibuat": "2025-02-04 14:44:00"
+    },
+    {
+        "id_homework": "HW012",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 4",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2025-12-01 15:19:00",
+        "tanggal_dibuat": "2024-12-03 07:46:00"
+    },
+    {
+        "id_homework": "HW013",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 79",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2023-04-17 18:43:00",
+        "tanggal_dibuat": "2023-12-16 07:55:00"
+    },
+    {
+        "id_homework": "HW014",
+        "nama_tugas": "Jaringan Komputer – Tugas 39",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2024-05-15 23:40:00",
+        "tanggal_dibuat": "2023-11-16 17:38:00"
+    },
+    {
+        "id_homework": "HW015",
+        "nama_tugas": "Pemrograman Web – Tugas 98",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2025-04-12 09:58:00",
+        "tanggal_dibuat": "2025-07-18 21:17:00"
+    },
+    {
+        "id_homework": "HW016",
+        "nama_tugas": "Keamanan Informasi – Tugas 92",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-10-16 14:13:00",
+        "tanggal_dibuat": "2024-01-30 09:43:00"
+    },
+    {
+        "id_homework": "HW017",
+        "nama_tugas": "Pemrograman Web – Tugas 59",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2023-02-17 14:28:00",
+        "tanggal_dibuat": "2023-09-02 20:59:00"
+    },
+    {
+        "id_homework": "HW018",
+        "nama_tugas": "Basis Data – Tugas 14",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2025-04-16 21:14:00",
+        "tanggal_dibuat": "2024-08-29 12:40:00"
+    },
+    {
+        "id_homework": "HW019",
+        "nama_tugas": "Struktur Data – Tugas 72",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2024-01-30 10:31:00",
+        "tanggal_dibuat": "2024-11-13 20:40:00"
+    },
+    {
+        "id_homework": "HW020",
+        "nama_tugas": "Sistem Operasi – Tugas 42",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2024-03-31 14:28:00",
+        "tanggal_dibuat": "2025-07-24 16:27:00"
+    },
+    {
+        "id_homework": "HW021",
+        "nama_tugas": "Pemrograman Mobile – Tugas 87",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2025-11-07 18:16:00",
+        "tanggal_dibuat": "2024-01-17 09:04:00"
+    },
+    {
+        "id_homework": "HW022",
+        "nama_tugas": "Pemrograman Mobile – Tugas 95",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2024-03-09 19:14:00",
+        "tanggal_dibuat": "2025-04-06 22:42:00"
+    },
+    {
+        "id_homework": "HW023",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 87",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2025-06-10 12:48:00",
+        "tanggal_dibuat": "2025-08-15 15:26:00"
+    },
+    {
+        "id_homework": "HW024",
+        "nama_tugas": "Jaringan Komputer – Tugas 12",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2025-07-19 16:54:00",
+        "tanggal_dibuat": "2023-12-23 20:52:00"
+    },
+    {
+        "id_homework": "HW025",
+        "nama_tugas": "Sistem Operasi – Tugas 3",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2025-08-12 10:06:00",
+        "tanggal_dibuat": "2024-12-19 10:07:00"
+    },
+    {
+        "id_homework": "HW026",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 86",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2025-03-14 09:28:00",
+        "tanggal_dibuat": "2025-01-14 20:44:00"
+    },
+    {
+        "id_homework": "HW027",
+        "nama_tugas": "Pemrograman Web – Tugas 3",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2023-02-02 17:23:00",
+        "tanggal_dibuat": "2023-06-15 08:30:00"
+    },
+    {
+        "id_homework": "HW028",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 89",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2024-01-09 22:45:00",
+        "tanggal_dibuat": "2023-06-18 08:42:00"
+    },
+    {
+        "id_homework": "HW029",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 96",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2025-07-17 08:41:00",
+        "tanggal_dibuat": "2024-11-24 08:56:00"
+    },
+    {
+        "id_homework": "HW030",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 31",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2025-01-17 10:59:00",
+        "tanggal_dibuat": "2023-06-08 20:49:00"
+    },
+    {
+        "id_homework": "HW031",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 97",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2024-05-06 23:32:00",
+        "tanggal_dibuat": "2024-09-09 18:47:00"
+    },
+    {
+        "id_homework": "HW032",
+        "nama_tugas": "Struktur Data – Tugas 47",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2024-01-10 16:13:00",
+        "tanggal_dibuat": "2025-08-17 10:19:00"
+    },
+    {
+        "id_homework": "HW033",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 21",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2024-12-31 22:28:00",
+        "tanggal_dibuat": "2025-08-29 12:27:00"
+    },
+    {
+        "id_homework": "HW034",
+        "nama_tugas": "Struktur Data – Tugas 71",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2024-08-09 22:37:00",
+        "tanggal_dibuat": "2023-05-18 15:14:00"
+    },
+    {
+        "id_homework": "HW035",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 74",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2024-10-17 14:49:00",
+        "tanggal_dibuat": "2025-04-01 13:56:00"
+    },
+    {
+        "id_homework": "HW036",
+        "nama_tugas": "Jaringan Komputer – Tugas 32",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2023-01-18 10:08:00",
+        "tanggal_dibuat": "2023-03-31 09:18:00"
+    },
+    {
+        "id_homework": "HW037",
+        "nama_tugas": "Struktur Data – Tugas 68",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-07-07 20:49:00",
+        "tanggal_dibuat": "2023-05-16 18:35:00"
+    },
+    {
+        "id_homework": "HW038",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 57",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2025-07-02 12:08:00",
+        "tanggal_dibuat": "2025-05-29 08:39:00"
+    },
+    {
+        "id_homework": "HW039",
+        "nama_tugas": "Struktur Data – Tugas 12",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2024-07-31 14:23:00",
+        "tanggal_dibuat": "2023-04-06 16:20:00"
+    },
+    {
+        "id_homework": "HW040",
+        "nama_tugas": "Basis Data – Tugas 38",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2024-02-15 12:24:00",
+        "tanggal_dibuat": "2023-01-08 07:33:00"
+    },
+    {
+        "id_homework": "HW041",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 20",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2024-10-27 19:15:00",
+        "tanggal_dibuat": "2023-03-10 18:46:00"
+    },
+    {
+        "id_homework": "HW042",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 34",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2023-07-02 20:06:00",
+        "tanggal_dibuat": "2024-12-13 18:29:00"
+    },
+    {
+        "id_homework": "HW043",
+        "nama_tugas": "Pemrograman Web – Tugas 100",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2024-01-24 20:45:00",
+        "tanggal_dibuat": "2023-06-29 16:35:00"
+    },
+    {
+        "id_homework": "HW044",
+        "nama_tugas": "Jaringan Komputer – Tugas 20",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2025-04-15 09:00:00",
+        "tanggal_dibuat": "2023-06-04 18:28:00"
+    },
+    {
+        "id_homework": "HW045",
+        "nama_tugas": "Basis Data – Tugas 36",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2024-02-29 12:11:00",
+        "tanggal_dibuat": "2023-10-22 14:33:00"
+    },
+    {
+        "id_homework": "HW046",
+        "nama_tugas": "Keamanan Informasi – Tugas 17",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-10-21 13:42:00",
+        "tanggal_dibuat": "2025-02-09 22:08:00"
+    },
+    {
+        "id_homework": "HW047",
+        "nama_tugas": "Pemrograman Web – Tugas 34",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2025-09-01 15:12:00",
+        "tanggal_dibuat": "2025-02-11 08:44:00"
+    },
+    {
+        "id_homework": "HW048",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 2",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2024-06-21 13:51:00",
+        "tanggal_dibuat": "2023-05-02 09:47:00"
+    },
+    {
+        "id_homework": "HW049",
+        "nama_tugas": "Sistem Operasi – Tugas 9",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-01-31 19:33:00",
+        "tanggal_dibuat": "2024-02-16 11:53:00"
+    },
+    {
+        "id_homework": "HW050",
+        "nama_tugas": "Basis Data – Tugas 36",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2025-03-23 23:42:00",
+        "tanggal_dibuat": "2025-12-19 07:50:00"
+    },
+    {
+        "id_homework": "HW051",
+        "nama_tugas": "Pemrograman Web – Tugas 74",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2024-12-16 12:28:00",
+        "tanggal_dibuat": "2023-10-12 11:00:00"
+    },
+    {
+        "id_homework": "HW052",
+        "nama_tugas": "Basis Data – Tugas 70",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2025-06-21 20:10:00",
+        "tanggal_dibuat": "2024-01-26 14:57:00"
+    },
+    {
+        "id_homework": "HW053",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 34",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2023-03-02 12:37:00",
+        "tanggal_dibuat": "2023-01-31 18:10:00"
+    },
+    {
+        "id_homework": "HW054",
+        "nama_tugas": "Keamanan Informasi – Tugas 55",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2023-03-30 12:14:00",
+        "tanggal_dibuat": "2024-11-02 20:27:00"
+    },
+    {
+        "id_homework": "HW055",
+        "nama_tugas": "Pemrograman Web – Tugas 36",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2024-11-29 10:17:00",
+        "tanggal_dibuat": "2024-01-31 10:49:00"
+    },
+    {
+        "id_homework": "HW056",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 68",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2024-11-10 21:43:00",
+        "tanggal_dibuat": "2024-06-24 10:51:00"
+    },
+    {
+        "id_homework": "HW057",
+        "nama_tugas": "Keamanan Informasi – Tugas 39",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2023-03-05 17:51:00",
+        "tanggal_dibuat": "2024-05-23 08:20:00"
+    },
+    {
+        "id_homework": "HW058",
+        "nama_tugas": "Pemrograman Mobile – Tugas 62",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2025-11-04 11:59:00",
+        "tanggal_dibuat": "2024-12-01 16:24:00"
+    },
+    {
+        "id_homework": "HW059",
+        "nama_tugas": "Struktur Data – Tugas 55",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2024-01-25 14:14:00",
+        "tanggal_dibuat": "2025-05-31 14:11:00"
+    },
+    {
+        "id_homework": "HW060",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 24",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2023-07-25 13:18:00",
+        "tanggal_dibuat": "2024-12-07 18:49:00"
+    },
+    {
+        "id_homework": "HW061",
+        "nama_tugas": "Pemrograman Web – Tugas 1",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2025-09-14 21:51:00",
+        "tanggal_dibuat": "2025-07-30 21:31:00"
+    },
+    {
+        "id_homework": "HW062",
+        "nama_tugas": "Jaringan Komputer – Tugas 24",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2024-02-08 09:24:00",
+        "tanggal_dibuat": "2024-05-17 11:17:00"
+    },
+    {
+        "id_homework": "HW063",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 64",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2023-12-02 20:53:00",
+        "tanggal_dibuat": "2024-01-24 18:25:00"
+    },
+    {
+        "id_homework": "HW064",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 63",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2023-05-12 22:22:00",
+        "tanggal_dibuat": "2023-06-03 11:48:00"
+    },
+    {
+        "id_homework": "HW065",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 11",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2025-12-27 16:24:00",
+        "tanggal_dibuat": "2024-06-15 20:29:00"
+    },
+    {
+        "id_homework": "HW066",
+        "nama_tugas": "Pemrograman Mobile – Tugas 15",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2025-12-13 14:41:00",
+        "tanggal_dibuat": "2023-09-25 14:54:00"
+    },
+    {
+        "id_homework": "HW067",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 16",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2024-03-19 11:57:00",
+        "tanggal_dibuat": "2023-09-12 10:30:00"
+    },
+    {
+        "id_homework": "HW068",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 68",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2023-05-11 14:56:00",
+        "tanggal_dibuat": "2023-08-20 21:40:00"
+    },
+    {
+        "id_homework": "HW069",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 3",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2023-09-01 12:32:00",
+        "tanggal_dibuat": "2024-02-26 14:09:00"
+    },
+    {
+        "id_homework": "HW070",
+        "nama_tugas": "Sistem Operasi – Tugas 42",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2023-08-23 21:05:00",
+        "tanggal_dibuat": "2025-08-28 08:40:00"
+    },
+    {
+        "id_homework": "HW071",
+        "nama_tugas": "Jaringan Komputer – Tugas 40",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2024-02-23 15:57:00",
+        "tanggal_dibuat": "2024-02-19 14:07:00"
+    },
+    {
+        "id_homework": "HW072",
+        "nama_tugas": "Pemrograman Web – Tugas 33",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2023-11-18 19:33:00",
+        "tanggal_dibuat": "2025-01-31 07:46:00"
+    },
+    {
+        "id_homework": "HW073",
+        "nama_tugas": "Keamanan Informasi – Tugas 82",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-12-03 21:31:00",
+        "tanggal_dibuat": "2025-09-15 12:15:00"
+    },
+    {
+        "id_homework": "HW074",
+        "nama_tugas": "Sistem Operasi – Tugas 23",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2025-07-12 20:17:00",
+        "tanggal_dibuat": "2025-09-02 08:56:00"
+    },
+    {
+        "id_homework": "HW075",
+        "nama_tugas": "Struktur Data – Tugas 55",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2025-11-29 18:57:00",
+        "tanggal_dibuat": "2025-11-09 22:38:00"
+    },
+    {
+        "id_homework": "HW076",
+        "nama_tugas": "Pemrograman Mobile – Tugas 65",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2023-08-16 08:09:00",
+        "tanggal_dibuat": "2024-09-13 20:31:00"
+    },
+    {
+        "id_homework": "HW077",
+        "nama_tugas": "Keamanan Informasi – Tugas 58",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-01-02 13:15:00",
+        "tanggal_dibuat": "2023-03-17 18:14:00"
+    },
+    {
+        "id_homework": "HW078",
+        "nama_tugas": "Pemrograman Mobile – Tugas 22",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2025-01-18 23:47:00",
+        "tanggal_dibuat": "2024-02-05 17:00:00"
+    },
+    {
+        "id_homework": "HW079",
+        "nama_tugas": "Jaringan Komputer – Tugas 99",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2023-12-29 15:06:00",
+        "tanggal_dibuat": "2025-09-26 20:02:00"
+    },
+    {
+        "id_homework": "HW080",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 99",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2025-04-28 23:13:00",
+        "tanggal_dibuat": "2023-04-11 09:18:00"
+    },
+    {
+        "id_homework": "HW081",
+        "nama_tugas": "Pemrograman Mobile – Tugas 84",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2023-03-31 12:46:00",
+        "tanggal_dibuat": "2023-06-28 12:25:00"
+    },
+    {
+        "id_homework": "HW082",
+        "nama_tugas": "Struktur Data – Tugas 36",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2023-08-05 15:34:00",
+        "tanggal_dibuat": "2023-12-11 17:28:00"
+    },
+    {
+        "id_homework": "HW083",
+        "nama_tugas": "Basis Data – Tugas 48",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2024-08-23 15:26:00",
+        "tanggal_dibuat": "2024-06-08 18:48:00"
+    },
+    {
+        "id_homework": "HW084",
+        "nama_tugas": "Pemrograman Web – Tugas 42",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2025-09-03 09:12:00",
+        "tanggal_dibuat": "2025-07-14 16:27:00"
+    },
+    {
+        "id_homework": "HW085",
+        "nama_tugas": "Jaringan Komputer – Tugas 13",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2025-09-12 23:24:00",
+        "tanggal_dibuat": "2023-03-20 18:35:00"
+    },
+    {
+        "id_homework": "HW086",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 43",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2023-11-03 13:26:00",
+        "tanggal_dibuat": "2023-07-27 17:03:00"
+    },
+    {
+        "id_homework": "HW087",
+        "nama_tugas": "Keamanan Informasi – Tugas 17",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2023-08-28 13:32:00",
+        "tanggal_dibuat": "2023-07-28 16:32:00"
+    },
+    {
+        "id_homework": "HW088",
+        "nama_tugas": "Pemrograman Web – Tugas 84",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2023-10-13 16:59:00",
+        "tanggal_dibuat": "2024-04-21 21:21:00"
+    },
+    {
+        "id_homework": "HW089",
+        "nama_tugas": "Struktur Data – Tugas 5",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-04-18 13:38:00",
+        "tanggal_dibuat": "2023-07-14 18:43:00"
+    },
+    {
+        "id_homework": "HW090",
+        "nama_tugas": "Keamanan Informasi – Tugas 61",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2023-03-22 11:11:00",
+        "tanggal_dibuat": "2025-05-21 20:35:00"
+    },
+    {
+        "id_homework": "HW091",
+        "nama_tugas": "Basis Data – Tugas 41",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2024-12-20 16:56:00",
+        "tanggal_dibuat": "2024-05-02 15:04:00"
+    },
+    {
+        "id_homework": "HW092",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 75",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2024-12-25 23:23:00",
+        "tanggal_dibuat": "2025-11-08 08:11:00"
+    },
+    {
+        "id_homework": "HW093",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 68",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2023-04-05 12:15:00",
+        "tanggal_dibuat": "2024-07-06 08:49:00"
+    },
+    {
+        "id_homework": "HW094",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 69",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2024-07-08 23:17:00",
+        "tanggal_dibuat": "2024-04-22 10:52:00"
+    },
+    {
+        "id_homework": "HW095",
+        "nama_tugas": "Jaringan Komputer – Tugas 44",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2025-10-25 08:06:00",
+        "tanggal_dibuat": "2025-12-19 17:25:00"
+    },
+    {
+        "id_homework": "HW096",
+        "nama_tugas": "Pemrograman Mobile – Tugas 17",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2025-12-02 18:44:00",
+        "tanggal_dibuat": "2024-08-23 21:26:00"
+    },
+    {
+        "id_homework": "HW097",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 8",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2025-01-02 12:46:00",
+        "tanggal_dibuat": "2023-09-05 13:05:00"
+    },
+    {
+        "id_homework": "HW098",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 17",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2023-09-30 15:27:00",
+        "tanggal_dibuat": "2023-08-01 12:18:00"
+    },
+    {
+        "id_homework": "HW099",
+        "nama_tugas": "Pemrograman Web – Tugas 6",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2025-04-21 16:36:00",
+        "tanggal_dibuat": "2023-02-26 09:46:00"
+    },
+    {
+        "id_homework": "HW100",
+        "nama_tugas": "Sistem Operasi – Tugas 38",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2025-01-20 14:00:00",
+        "tanggal_dibuat": "2025-05-23 14:11:00"
+    },
+    {
+        "id_homework": "HW101",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 4",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2023-09-26 11:47:00",
+        "tanggal_dibuat": "2023-09-02 08:18:00"
+    },
+    {
+        "id_homework": "HW102",
+        "nama_tugas": "Pemrograman Web – Tugas 38",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2023-03-12 20:05:00",
+        "tanggal_dibuat": "2025-01-06 16:14:00"
+    },
+    {
+        "id_homework": "HW103",
+        "nama_tugas": "Struktur Data – Tugas 58",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2025-04-01 08:37:00",
+        "tanggal_dibuat": "2023-02-09 14:49:00"
+    },
+    {
+        "id_homework": "HW104",
+        "nama_tugas": "Pemrograman Web – Tugas 72",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2024-04-16 08:31:00",
+        "tanggal_dibuat": "2023-06-01 20:46:00"
+    },
+    {
+        "id_homework": "HW105",
+        "nama_tugas": "Basis Data – Tugas 46",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2025-10-03 17:28:00",
+        "tanggal_dibuat": "2024-04-24 12:20:00"
+    },
+    {
+        "id_homework": "HW106",
+        "nama_tugas": "Keamanan Informasi – Tugas 40",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2025-06-18 18:11:00",
+        "tanggal_dibuat": "2024-09-02 18:34:00"
+    },
+    {
+        "id_homework": "HW107",
+        "nama_tugas": "Struktur Data – Tugas 64",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2024-04-06 23:45:00",
+        "tanggal_dibuat": "2023-04-13 22:53:00"
+    },
+    {
+        "id_homework": "HW108",
+        "nama_tugas": "Pemrograman Mobile – Tugas 24",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2025-01-22 22:01:00",
+        "tanggal_dibuat": "2024-11-19 09:17:00"
+    },
+    {
+        "id_homework": "HW109",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 86",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2023-03-15 22:13:00",
+        "tanggal_dibuat": "2024-01-26 08:26:00"
+    },
+    {
+        "id_homework": "HW110",
+        "nama_tugas": "Jaringan Komputer – Tugas 73",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2025-01-03 23:15:00",
+        "tanggal_dibuat": "2025-07-04 21:40:00"
+    },
+    {
+        "id_homework": "HW111",
+        "nama_tugas": "Jaringan Komputer – Tugas 15",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2024-12-10 08:24:00",
+        "tanggal_dibuat": "2023-09-16 20:02:00"
+    },
+    {
+        "id_homework": "HW112",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 3",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2023-12-07 08:27:00",
+        "tanggal_dibuat": "2023-03-29 08:38:00"
+    },
+    {
+        "id_homework": "HW113",
+        "nama_tugas": "Pemrograman Web – Tugas 59",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2023-10-29 13:01:00",
+        "tanggal_dibuat": "2023-06-22 20:12:00"
+    },
+    {
+        "id_homework": "HW114",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 73",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2024-02-14 19:38:00",
+        "tanggal_dibuat": "2025-12-12 17:07:00"
+    },
+    {
+        "id_homework": "HW115",
+        "nama_tugas": "Sistem Operasi – Tugas 49",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-12-27 10:57:00",
+        "tanggal_dibuat": "2024-03-09 16:35:00"
+    },
+    {
+        "id_homework": "HW116",
+        "nama_tugas": "Keamanan Informasi – Tugas 78",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2024-05-21 17:29:00",
+        "tanggal_dibuat": "2025-08-12 22:51:00"
+    },
+    {
+        "id_homework": "HW117",
+        "nama_tugas": "Struktur Data – Tugas 19",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2025-10-22 11:16:00",
+        "tanggal_dibuat": "2025-05-19 13:39:00"
+    },
+    {
+        "id_homework": "HW118",
+        "nama_tugas": "Sistem Operasi – Tugas 14",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2024-09-13 21:48:00",
+        "tanggal_dibuat": "2024-01-06 08:19:00"
+    },
+    {
+        "id_homework": "HW119",
+        "nama_tugas": "Pemrograman Web – Tugas 99",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2025-03-06 10:07:00",
+        "tanggal_dibuat": "2023-06-19 14:44:00"
+    },
+    {
+        "id_homework": "HW120",
+        "nama_tugas": "Basis Data – Tugas 21",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2023-02-14 17:11:00",
+        "tanggal_dibuat": "2025-10-15 21:41:00"
+    },
+    {
+        "id_homework": "HW121",
+        "nama_tugas": "Jaringan Komputer – Tugas 25",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2024-03-23 18:11:00",
+        "tanggal_dibuat": "2024-06-21 21:10:00"
+    },
+    {
+        "id_homework": "HW122",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 73",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2025-06-06 08:24:00",
+        "tanggal_dibuat": "2024-05-05 10:30:00"
+    },
+    {
+        "id_homework": "HW123",
+        "nama_tugas": "Keamanan Informasi – Tugas 2",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-11-19 23:04:00",
+        "tanggal_dibuat": "2023-06-04 13:38:00"
+    },
+    {
+        "id_homework": "HW124",
+        "nama_tugas": "Struktur Data – Tugas 78",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2023-11-26 09:02:00",
+        "tanggal_dibuat": "2023-10-08 09:05:00"
+    },
+    {
+        "id_homework": "HW125",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 25",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2024-03-21 11:11:00",
+        "tanggal_dibuat": "2025-01-31 21:19:00"
+    },
+    {
+        "id_homework": "HW126",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 66",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2024-01-21 21:46:00",
+        "tanggal_dibuat": "2023-12-21 08:08:00"
+    },
+    {
+        "id_homework": "HW127",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 14",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2023-10-28 17:43:00",
+        "tanggal_dibuat": "2024-11-19 22:12:00"
+    },
+    {
+        "id_homework": "HW128",
+        "nama_tugas": "Basis Data – Tugas 36",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2025-11-29 10:46:00",
+        "tanggal_dibuat": "2024-05-08 15:37:00"
+    },
+    {
+        "id_homework": "HW129",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 63",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2024-02-04 19:52:00",
+        "tanggal_dibuat": "2023-04-24 18:03:00"
+    },
+    {
+        "id_homework": "HW130",
+        "nama_tugas": "Keamanan Informasi – Tugas 16",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-09-04 09:43:00",
+        "tanggal_dibuat": "2025-08-30 09:24:00"
+    },
+    {
+        "id_homework": "HW131",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 20",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2025-12-21 17:04:00",
+        "tanggal_dibuat": "2024-04-27 15:41:00"
+    },
+    {
+        "id_homework": "HW132",
+        "nama_tugas": "Struktur Data – Tugas 94",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2023-07-17 10:31:00",
+        "tanggal_dibuat": "2025-03-31 10:08:00"
+    },
+    {
+        "id_homework": "HW133",
+        "nama_tugas": "Struktur Data – Tugas 88",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2025-04-19 10:06:00",
+        "tanggal_dibuat": "2024-06-26 15:56:00"
+    },
+    {
+        "id_homework": "HW134",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 83",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2025-11-27 09:39:00",
+        "tanggal_dibuat": "2023-11-06 20:47:00"
+    },
+    {
+        "id_homework": "HW135",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 6",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2025-08-16 20:58:00",
+        "tanggal_dibuat": "2023-05-18 12:16:00"
+    },
+    {
+        "id_homework": "HW136",
+        "nama_tugas": "Keamanan Informasi – Tugas 88",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-03-28 11:40:00",
+        "tanggal_dibuat": "2025-09-30 18:00:00"
+    },
+    {
+        "id_homework": "HW137",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 86",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2025-08-28 15:56:00",
+        "tanggal_dibuat": "2023-05-30 22:51:00"
+    },
+    {
+        "id_homework": "HW138",
+        "nama_tugas": "Jaringan Komputer – Tugas 99",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2023-08-04 23:11:00",
+        "tanggal_dibuat": "2024-06-16 11:15:00"
+    },
+    {
+        "id_homework": "HW139",
+        "nama_tugas": "Sistem Operasi – Tugas 73",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2024-08-04 13:24:00",
+        "tanggal_dibuat": "2024-09-19 21:09:00"
+    },
+    {
+        "id_homework": "HW140",
+        "nama_tugas": "Basis Data – Tugas 61",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-12-18 12:16:00",
+        "tanggal_dibuat": "2023-07-02 19:53:00"
+    },
+    {
+        "id_homework": "HW141",
+        "nama_tugas": "Pemrograman Mobile – Tugas 24",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2023-12-08 20:49:00",
+        "tanggal_dibuat": "2023-12-09 20:49:00"
+    },
+    {
+        "id_homework": "HW142",
+        "nama_tugas": "Pemrograman Web – Tugas 38",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2024-07-07 09:16:00",
+        "tanggal_dibuat": "2025-07-27 16:10:00"
+    },
+    {
+        "id_homework": "HW143",
+        "nama_tugas": "Keamanan Informasi – Tugas 3",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2023-05-06 19:44:00",
+        "tanggal_dibuat": "2024-11-30 10:16:00"
+    },
+    {
+        "id_homework": "HW144",
+        "nama_tugas": "Pemrograman Mobile – Tugas 4",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2025-07-13 20:17:00",
+        "tanggal_dibuat": "2025-03-20 19:47:00"
+    },
+    {
+        "id_homework": "HW145",
+        "nama_tugas": "Sistem Operasi – Tugas 64",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2023-04-20 15:31:00",
+        "tanggal_dibuat": "2024-09-18 20:07:00"
+    },
+    {
+        "id_homework": "HW146",
+        "nama_tugas": "Sistem Operasi – Tugas 47",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-12-06 19:24:00",
+        "tanggal_dibuat": "2023-09-08 08:45:00"
+    },
+    {
+        "id_homework": "HW147",
+        "nama_tugas": "Jaringan Komputer – Tugas 65",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2023-10-02 19:14:00",
+        "tanggal_dibuat": "2024-08-15 09:55:00"
+    },
+    {
+        "id_homework": "HW148",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 17",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2023-09-23 20:02:00",
+        "tanggal_dibuat": "2025-08-10 10:33:00"
+    },
+    {
+        "id_homework": "HW149",
+        "nama_tugas": "Keamanan Informasi – Tugas 92",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2024-07-08 09:47:00",
+        "tanggal_dibuat": "2024-07-09 11:26:00"
+    },
+    {
+        "id_homework": "HW150",
+        "nama_tugas": "Sistem Operasi – Tugas 98",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2024-01-20 09:19:00",
+        "tanggal_dibuat": "2024-05-18 16:55:00"
+    },
+    {
+        "id_homework": "HW151",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 58",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2025-01-27 20:02:00",
+        "tanggal_dibuat": "2025-02-14 22:10:00"
+    },
+    {
+        "id_homework": "HW152",
+        "nama_tugas": "Keamanan Informasi – Tugas 41",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2024-09-14 10:13:00",
+        "tanggal_dibuat": "2025-04-24 21:25:00"
+    },
+    {
+        "id_homework": "HW153",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 21",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2024-08-20 20:39:00",
+        "tanggal_dibuat": "2023-02-13 07:41:00"
+    },
+    {
+        "id_homework": "HW154",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 49",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2023-12-27 23:29:00",
+        "tanggal_dibuat": "2024-12-02 18:53:00"
+    },
+    {
+        "id_homework": "HW155",
+        "nama_tugas": "Pemrograman Mobile – Tugas 30",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2023-04-18 22:34:00",
+        "tanggal_dibuat": "2025-06-20 08:52:00"
+    },
+    {
+        "id_homework": "HW156",
+        "nama_tugas": "Struktur Data – Tugas 42",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2025-08-20 23:25:00",
+        "tanggal_dibuat": "2023-05-21 21:16:00"
+    },
+    {
+        "id_homework": "HW157",
+        "nama_tugas": "Sistem Operasi – Tugas 70",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-04-12 18:06:00",
+        "tanggal_dibuat": "2023-10-18 09:06:00"
+    },
+    {
+        "id_homework": "HW158",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 42",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2023-03-30 11:55:00",
+        "tanggal_dibuat": "2025-10-15 07:13:00"
+    },
+    {
+        "id_homework": "HW159",
+        "nama_tugas": "Keamanan Informasi – Tugas 61",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2023-04-28 17:09:00",
+        "tanggal_dibuat": "2024-05-10 21:00:00"
+    },
+    {
+        "id_homework": "HW160",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 46",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2025-05-02 23:46:00",
+        "tanggal_dibuat": "2025-11-05 18:22:00"
+    },
+    {
+        "id_homework": "HW161",
+        "nama_tugas": "Sistem Operasi – Tugas 4",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2023-02-21 21:09:00",
+        "tanggal_dibuat": "2023-06-26 11:35:00"
+    },
+    {
+        "id_homework": "HW162",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 2",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2023-10-29 22:02:00",
+        "tanggal_dibuat": "2023-04-25 22:24:00"
+    },
+    {
+        "id_homework": "HW163",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 32",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2023-02-07 18:43:00",
+        "tanggal_dibuat": "2024-11-07 15:12:00"
+    },
+    {
+        "id_homework": "HW164",
+        "nama_tugas": "Pemrograman Web – Tugas 29",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2023-12-24 09:36:00",
+        "tanggal_dibuat": "2023-05-26 12:46:00"
+    },
+    {
+        "id_homework": "HW165",
+        "nama_tugas": "Pemrograman Web – Tugas 58",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2023-04-17 21:43:00",
+        "tanggal_dibuat": "2025-04-20 21:09:00"
+    },
+    {
+        "id_homework": "HW166",
+        "nama_tugas": "Jaringan Komputer – Tugas 2",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2023-12-26 20:52:00",
+        "tanggal_dibuat": "2023-11-03 08:11:00"
+    },
+    {
+        "id_homework": "HW167",
+        "nama_tugas": "Sistem Operasi – Tugas 15",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2025-04-17 14:27:00",
+        "tanggal_dibuat": "2025-05-26 09:05:00"
+    },
+    {
+        "id_homework": "HW168",
+        "nama_tugas": "Sistem Operasi – Tugas 54",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2023-06-12 09:26:00",
+        "tanggal_dibuat": "2023-09-24 15:46:00"
+    },
+    {
+        "id_homework": "HW169",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 24",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2025-04-08 19:48:00",
+        "tanggal_dibuat": "2025-01-19 08:27:00"
+    },
+    {
+        "id_homework": "HW170",
+        "nama_tugas": "Basis Data – Tugas 33",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2023-01-26 12:40:00",
+        "tanggal_dibuat": "2023-08-05 07:05:00"
+    },
+    {
+        "id_homework": "HW171",
+        "nama_tugas": "Pemrograman Web – Tugas 95",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2025-05-29 10:45:00",
+        "tanggal_dibuat": "2024-11-24 22:48:00"
+    },
+    {
+        "id_homework": "HW172",
+        "nama_tugas": "Keamanan Informasi – Tugas 86",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2023-10-15 08:44:00",
+        "tanggal_dibuat": "2024-09-14 12:26:00"
+    },
+    {
+        "id_homework": "HW173",
+        "nama_tugas": "Jaringan Komputer – Tugas 93",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2023-02-19 21:15:00",
+        "tanggal_dibuat": "2023-09-21 08:42:00"
+    },
+    {
+        "id_homework": "HW174",
+        "nama_tugas": "Basis Data – Tugas 5",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2024-05-31 20:46:00",
+        "tanggal_dibuat": "2025-12-24 20:56:00"
+    },
+    {
+        "id_homework": "HW175",
+        "nama_tugas": "Sistem Operasi – Tugas 27",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2023-01-07 16:55:00",
+        "tanggal_dibuat": "2023-12-28 16:14:00"
+    },
+    {
+        "id_homework": "HW176",
+        "nama_tugas": "Pemrograman Mobile – Tugas 5",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2024-09-10 14:28:00",
+        "tanggal_dibuat": "2025-01-24 19:37:00"
+    },
+    {
+        "id_homework": "HW177",
+        "nama_tugas": "Basis Data – Tugas 12",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2025-12-04 09:27:00",
+        "tanggal_dibuat": "2024-04-26 21:56:00"
+    },
+    {
+        "id_homework": "HW178",
+        "nama_tugas": "Sistem Operasi – Tugas 98",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2023-07-20 20:29:00",
+        "tanggal_dibuat": "2024-06-15 07:08:00"
+    },
+    {
+        "id_homework": "HW179",
+        "nama_tugas": "Pemrograman Web – Tugas 99",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2023-04-14 13:29:00",
+        "tanggal_dibuat": "2023-03-02 12:15:00"
+    },
+    {
+        "id_homework": "HW180",
+        "nama_tugas": "Basis Data – Tugas 64",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-01-10 12:44:00",
+        "tanggal_dibuat": "2024-08-03 22:00:00"
+    },
+    {
+        "id_homework": "HW181",
+        "nama_tugas": "Basis Data – Tugas 31",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2023-09-10 19:39:00",
+        "tanggal_dibuat": "2025-12-25 12:56:00"
+    },
+    {
+        "id_homework": "HW182",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 56",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2023-06-18 18:58:00",
+        "tanggal_dibuat": "2023-05-23 18:32:00"
+    },
+    {
+        "id_homework": "HW183",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 77",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2024-08-28 12:15:00",
+        "tanggal_dibuat": "2025-09-23 21:09:00"
+    },
+    {
+        "id_homework": "HW184",
+        "nama_tugas": "Keamanan Informasi – Tugas 45",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-07-06 09:04:00",
+        "tanggal_dibuat": "2023-02-25 11:16:00"
+    },
+    {
+        "id_homework": "HW185",
+        "nama_tugas": "Keamanan Informasi – Tugas 16",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2023-05-01 16:18:00",
+        "tanggal_dibuat": "2025-02-12 16:04:00"
+    },
+    {
+        "id_homework": "HW186",
+        "nama_tugas": "Pemrograman Web – Tugas 77",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2023-10-03 12:33:00",
+        "tanggal_dibuat": "2023-09-18 20:25:00"
+    },
+    {
+        "id_homework": "HW187",
+        "nama_tugas": "Struktur Data – Tugas 63",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2023-11-04 23:19:00",
+        "tanggal_dibuat": "2025-11-23 22:08:00"
+    },
+    {
+        "id_homework": "HW188",
+        "nama_tugas": "Struktur Data – Tugas 99",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-05-29 13:44:00",
+        "tanggal_dibuat": "2025-10-01 19:34:00"
+    },
+    {
+        "id_homework": "HW189",
+        "nama_tugas": "Sistem Operasi – Tugas 85",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-07-12 14:18:00",
+        "tanggal_dibuat": "2024-09-07 15:04:00"
+    },
+    {
+        "id_homework": "HW190",
+        "nama_tugas": "Jaringan Komputer – Tugas 42",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2023-05-02 12:17:00",
+        "tanggal_dibuat": "2023-12-28 18:12:00"
+    },
+    {
+        "id_homework": "HW191",
+        "nama_tugas": "Keamanan Informasi – Tugas 56",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2023-08-11 14:42:00",
+        "tanggal_dibuat": "2025-01-01 13:56:00"
+    },
+    {
+        "id_homework": "HW192",
+        "nama_tugas": "Sistem Operasi – Tugas 88",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2023-07-28 14:54:00",
+        "tanggal_dibuat": "2023-03-26 19:42:00"
+    },
+    {
+        "id_homework": "HW193",
+        "nama_tugas": "Keamanan Informasi – Tugas 67",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2023-10-21 19:08:00",
+        "tanggal_dibuat": "2023-05-02 19:37:00"
+    },
+    {
+        "id_homework": "HW194",
+        "nama_tugas": "Basis Data – Tugas 13",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-04-11 14:26:00",
+        "tanggal_dibuat": "2025-01-23 13:36:00"
+    },
+    {
+        "id_homework": "HW195",
+        "nama_tugas": "Pemrograman Web – Tugas 61",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2025-11-02 23:43:00",
+        "tanggal_dibuat": "2023-11-07 11:37:00"
+    },
+    {
+        "id_homework": "HW196",
+        "nama_tugas": "Jaringan Komputer – Tugas 63",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2023-07-11 08:04:00",
+        "tanggal_dibuat": "2024-12-19 10:23:00"
+    },
+    {
+        "id_homework": "HW197",
+        "nama_tugas": "Pemrograman Web – Tugas 69",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2024-02-10 17:25:00",
+        "tanggal_dibuat": "2025-04-28 12:51:00"
+    },
+    {
+        "id_homework": "HW198",
+        "nama_tugas": "Pemrograman Web – Tugas 65",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2023-10-22 23:14:00",
+        "tanggal_dibuat": "2024-05-27 20:04:00"
+    },
+    {
+        "id_homework": "HW199",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 72",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2024-07-01 12:04:00",
+        "tanggal_dibuat": "2024-04-18 22:46:00"
+    },
+    {
+        "id_homework": "HW200",
+        "nama_tugas": "Sistem Operasi – Tugas 35",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-06-14 12:43:00",
+        "tanggal_dibuat": "2024-07-02 09:24:00"
+    },
+    {
+        "id_homework": "HW201",
+        "nama_tugas": "Sistem Operasi – Tugas 30",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-09-08 19:42:00",
+        "tanggal_dibuat": "2024-12-03 22:22:00"
+    },
+    {
+        "id_homework": "HW202",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 3",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2023-10-01 10:38:00",
+        "tanggal_dibuat": "2025-11-12 10:23:00"
+    },
+    {
+        "id_homework": "HW203",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 10",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2025-03-13 22:12:00",
+        "tanggal_dibuat": "2024-08-10 17:22:00"
+    },
+    {
+        "id_homework": "HW204",
+        "nama_tugas": "Struktur Data – Tugas 9",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2023-11-28 22:44:00",
+        "tanggal_dibuat": "2025-12-06 10:11:00"
+    },
+    {
+        "id_homework": "HW205",
+        "nama_tugas": "Struktur Data – Tugas 79",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-08-08 18:36:00",
+        "tanggal_dibuat": "2023-05-07 19:13:00"
+    },
+    {
+        "id_homework": "HW206",
+        "nama_tugas": "Keamanan Informasi – Tugas 77",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2025-10-04 09:07:00",
+        "tanggal_dibuat": "2025-10-10 17:10:00"
+    },
+    {
+        "id_homework": "HW207",
+        "nama_tugas": "Pemrograman Mobile – Tugas 72",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2024-12-28 14:27:00",
+        "tanggal_dibuat": "2023-01-07 12:14:00"
+    },
+    {
+        "id_homework": "HW208",
+        "nama_tugas": "Basis Data – Tugas 82",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2023-09-30 15:17:00",
+        "tanggal_dibuat": "2025-03-02 19:04:00"
+    },
+    {
+        "id_homework": "HW209",
+        "nama_tugas": "Keamanan Informasi – Tugas 97",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2023-12-04 23:59:00",
+        "tanggal_dibuat": "2025-02-09 14:55:00"
+    },
+    {
+        "id_homework": "HW210",
+        "nama_tugas": "Pemrograman Mobile – Tugas 47",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2024-12-07 10:38:00",
+        "tanggal_dibuat": "2024-01-12 13:55:00"
+    },
+    {
+        "id_homework": "HW211",
+        "nama_tugas": "Keamanan Informasi – Tugas 55",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2024-03-18 18:23:00",
+        "tanggal_dibuat": "2024-05-08 21:12:00"
+    },
+    {
+        "id_homework": "HW212",
+        "nama_tugas": "Pemrograman Web – Tugas 92",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2025-12-22 19:47:00",
+        "tanggal_dibuat": "2025-05-25 17:46:00"
+    },
+    {
+        "id_homework": "HW213",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 10",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2025-03-11 22:02:00",
+        "tanggal_dibuat": "2025-03-27 13:50:00"
+    },
+    {
+        "id_homework": "HW214",
+        "nama_tugas": "Pemrograman Mobile – Tugas 13",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2025-05-29 22:48:00",
+        "tanggal_dibuat": "2025-04-09 07:40:00"
+    },
+    {
+        "id_homework": "HW215",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 79",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2024-02-06 13:53:00",
+        "tanggal_dibuat": "2023-05-15 10:53:00"
+    },
+    {
+        "id_homework": "HW216",
+        "nama_tugas": "Pemrograman Mobile – Tugas 40",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2023-08-09 22:03:00",
+        "tanggal_dibuat": "2023-05-28 12:22:00"
+    },
+    {
+        "id_homework": "HW217",
+        "nama_tugas": "Sistem Operasi – Tugas 27",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2023-02-20 22:28:00",
+        "tanggal_dibuat": "2024-10-20 21:17:00"
+    },
+    {
+        "id_homework": "HW218",
+        "nama_tugas": "Keamanan Informasi – Tugas 95",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-04-09 08:46:00",
+        "tanggal_dibuat": "2025-06-17 13:35:00"
+    },
+    {
+        "id_homework": "HW219",
+        "nama_tugas": "Pemrograman Mobile – Tugas 8",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2024-10-28 10:50:00",
+        "tanggal_dibuat": "2024-10-28 16:22:00"
+    },
+    {
+        "id_homework": "HW220",
+        "nama_tugas": "Jaringan Komputer – Tugas 46",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2024-08-30 23:46:00",
+        "tanggal_dibuat": "2023-04-15 19:00:00"
+    },
+    {
+        "id_homework": "HW221",
+        "nama_tugas": "Basis Data – Tugas 86",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2024-08-18 13:41:00",
+        "tanggal_dibuat": "2024-08-25 22:29:00"
+    },
+    {
+        "id_homework": "HW222",
+        "nama_tugas": "Sistem Operasi – Tugas 58",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2025-09-18 23:58:00",
+        "tanggal_dibuat": "2025-02-02 14:52:00"
+    },
+    {
+        "id_homework": "HW223",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 24",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2024-03-02 20:28:00",
+        "tanggal_dibuat": "2024-02-17 22:10:00"
+    },
+    {
+        "id_homework": "HW224",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 96",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2025-07-31 20:43:00",
+        "tanggal_dibuat": "2025-09-14 09:58:00"
+    },
+    {
+        "id_homework": "HW225",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 74",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2024-05-28 20:38:00",
+        "tanggal_dibuat": "2025-07-01 07:02:00"
+    },
+    {
+        "id_homework": "HW226",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 81",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2023-06-26 09:14:00",
+        "tanggal_dibuat": "2025-03-02 22:41:00"
+    },
+    {
+        "id_homework": "HW227",
+        "nama_tugas": "Basis Data – Tugas 66",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2024-11-05 17:42:00",
+        "tanggal_dibuat": "2024-01-25 22:33:00"
+    },
+    {
+        "id_homework": "HW228",
+        "nama_tugas": "Keamanan Informasi – Tugas 45",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2023-06-21 09:51:00",
+        "tanggal_dibuat": "2024-10-10 09:27:00"
+    },
+    {
+        "id_homework": "HW229",
+        "nama_tugas": "Pemrograman Mobile – Tugas 78",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2025-11-20 10:04:00",
+        "tanggal_dibuat": "2024-08-30 17:57:00"
+    },
+    {
+        "id_homework": "HW230",
+        "nama_tugas": "Keamanan Informasi – Tugas 97",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2024-06-08 18:18:00",
+        "tanggal_dibuat": "2025-11-20 12:48:00"
+    },
+    {
+        "id_homework": "HW231",
+        "nama_tugas": "Basis Data – Tugas 33",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2023-01-07 14:08:00",
+        "tanggal_dibuat": "2024-08-12 21:24:00"
+    },
+    {
+        "id_homework": "HW232",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 95",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2024-12-02 15:25:00",
+        "tanggal_dibuat": "2023-08-18 16:00:00"
+    },
+    {
+        "id_homework": "HW233",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 41",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2023-08-29 16:35:00",
+        "tanggal_dibuat": "2025-05-12 14:17:00"
+    },
+    {
+        "id_homework": "HW234",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 25",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2025-10-10 13:50:00",
+        "tanggal_dibuat": "2025-06-08 21:55:00"
+    },
+    {
+        "id_homework": "HW235",
+        "nama_tugas": "Jaringan Komputer – Tugas 1",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2023-05-12 08:06:00",
+        "tanggal_dibuat": "2023-04-19 09:31:00"
+    },
+    {
+        "id_homework": "HW236",
+        "nama_tugas": "Keamanan Informasi – Tugas 32",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-01-19 13:27:00",
+        "tanggal_dibuat": "2024-05-08 21:36:00"
+    },
+    {
+        "id_homework": "HW237",
+        "nama_tugas": "Pemrograman Mobile – Tugas 55",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2023-07-13 12:20:00",
+        "tanggal_dibuat": "2025-10-16 18:55:00"
+    },
+    {
+        "id_homework": "HW238",
+        "nama_tugas": "Jaringan Komputer – Tugas 54",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2023-08-19 13:51:00",
+        "tanggal_dibuat": "2025-01-19 15:57:00"
+    },
+    {
+        "id_homework": "HW239",
+        "nama_tugas": "Jaringan Komputer – Tugas 78",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2024-11-16 18:24:00",
+        "tanggal_dibuat": "2025-08-30 16:25:00"
+    },
+    {
+        "id_homework": "HW240",
+        "nama_tugas": "Struktur Data – Tugas 89",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2025-05-03 11:42:00",
+        "tanggal_dibuat": "2025-03-29 19:59:00"
+    },
+    {
+        "id_homework": "HW241",
+        "nama_tugas": "Pemrograman Mobile – Tugas 8",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2024-09-12 14:55:00",
+        "tanggal_dibuat": "2024-04-23 08:48:00"
+    },
+    {
+        "id_homework": "HW242",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 23",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2025-11-04 16:19:00",
+        "tanggal_dibuat": "2025-09-08 22:56:00"
+    },
+    {
+        "id_homework": "HW243",
+        "nama_tugas": "Jaringan Komputer – Tugas 26",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2023-12-11 09:44:00",
+        "tanggal_dibuat": "2024-07-18 11:13:00"
+    },
+    {
+        "id_homework": "HW244",
+        "nama_tugas": "Keamanan Informasi – Tugas 63",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-11-26 08:55:00",
+        "tanggal_dibuat": "2024-12-30 11:34:00"
+    },
+    {
+        "id_homework": "HW245",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 4",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2023-07-06 21:39:00",
+        "tanggal_dibuat": "2024-09-07 21:01:00"
+    },
+    {
+        "id_homework": "HW246",
+        "nama_tugas": "Pemrograman Mobile – Tugas 60",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2023-07-30 09:15:00",
+        "tanggal_dibuat": "2023-11-26 19:21:00"
+    },
+    {
+        "id_homework": "HW247",
+        "nama_tugas": "Pemrograman Mobile – Tugas 80",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2023-01-21 17:53:00",
+        "tanggal_dibuat": "2023-06-09 18:25:00"
+    },
+    {
+        "id_homework": "HW248",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 88",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2024-05-05 12:26:00",
+        "tanggal_dibuat": "2024-04-25 09:46:00"
+    },
+    {
+        "id_homework": "HW249",
+        "nama_tugas": "Pemrograman Mobile – Tugas 47",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2023-05-24 23:45:00",
+        "tanggal_dibuat": "2025-07-24 11:48:00"
+    },
+    {
+        "id_homework": "HW250",
+        "nama_tugas": "Pemrograman Web – Tugas 14",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2024-06-16 14:29:00",
+        "tanggal_dibuat": "2024-03-16 13:02:00"
+    },
+    {
+        "id_homework": "HW251",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 33",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2024-12-08 21:42:00",
+        "tanggal_dibuat": "2024-12-20 19:55:00"
+    },
+    {
+        "id_homework": "HW252",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 81",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2025-09-20 20:35:00",
+        "tanggal_dibuat": "2025-10-13 12:16:00"
+    },
+    {
+        "id_homework": "HW253",
+        "nama_tugas": "Pemrograman Mobile – Tugas 32",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2024-04-18 17:27:00",
+        "tanggal_dibuat": "2024-11-23 15:27:00"
+    },
+    {
+        "id_homework": "HW254",
+        "nama_tugas": "Pemrograman Mobile – Tugas 98",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2025-03-10 21:05:00",
+        "tanggal_dibuat": "2023-07-26 20:19:00"
+    },
+    {
+        "id_homework": "HW255",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 8",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2025-05-05 18:04:00",
+        "tanggal_dibuat": "2025-01-12 19:50:00"
+    },
+    {
+        "id_homework": "HW256",
+        "nama_tugas": "Struktur Data – Tugas 43",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-10-06 17:10:00",
+        "tanggal_dibuat": "2024-01-08 07:44:00"
+    },
+    {
+        "id_homework": "HW257",
+        "nama_tugas": "Pemrograman Mobile – Tugas 13",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2024-07-08 18:07:00",
+        "tanggal_dibuat": "2024-02-12 07:23:00"
+    },
+    {
+        "id_homework": "HW258",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 31",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2023-05-09 11:31:00",
+        "tanggal_dibuat": "2024-03-06 07:07:00"
+    },
+    {
+        "id_homework": "HW259",
+        "nama_tugas": "Struktur Data – Tugas 33",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2024-07-22 18:49:00",
+        "tanggal_dibuat": "2024-11-26 14:03:00"
+    },
+    {
+        "id_homework": "HW260",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 17",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2023-04-24 10:00:00",
+        "tanggal_dibuat": "2023-04-05 20:02:00"
+    },
+    {
+        "id_homework": "HW261",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 35",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2025-02-20 12:03:00",
+        "tanggal_dibuat": "2024-09-16 13:03:00"
+    },
+    {
+        "id_homework": "HW262",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 80",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2023-05-08 16:56:00",
+        "tanggal_dibuat": "2025-09-15 13:49:00"
+    },
+    {
+        "id_homework": "HW263",
+        "nama_tugas": "Pemrograman Mobile – Tugas 29",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2024-10-02 08:37:00",
+        "tanggal_dibuat": "2025-09-07 21:24:00"
+    },
+    {
+        "id_homework": "HW264",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 87",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2023-03-14 09:15:00",
+        "tanggal_dibuat": "2024-03-29 21:52:00"
+    },
+    {
+        "id_homework": "HW265",
+        "nama_tugas": "Struktur Data – Tugas 20",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-10-27 23:05:00",
+        "tanggal_dibuat": "2023-07-24 08:44:00"
+    },
+    {
+        "id_homework": "HW266",
+        "nama_tugas": "Jaringan Komputer – Tugas 72",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2024-10-22 20:40:00",
+        "tanggal_dibuat": "2024-03-31 12:33:00"
+    },
+    {
+        "id_homework": "HW267",
+        "nama_tugas": "Keamanan Informasi – Tugas 19",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-11-05 21:10:00",
+        "tanggal_dibuat": "2025-06-09 17:52:00"
+    },
+    {
+        "id_homework": "HW268",
+        "nama_tugas": "Keamanan Informasi – Tugas 65",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2023-07-17 20:05:00",
+        "tanggal_dibuat": "2025-02-17 20:32:00"
+    },
+    {
+        "id_homework": "HW269",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 82",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2023-02-12 14:35:00",
+        "tanggal_dibuat": "2025-03-02 22:48:00"
+    },
+    {
+        "id_homework": "HW270",
+        "nama_tugas": "Sistem Operasi – Tugas 63",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2023-04-07 19:41:00",
+        "tanggal_dibuat": "2023-05-28 10:12:00"
+    },
+    {
+        "id_homework": "HW271",
+        "nama_tugas": "Pemrograman Mobile – Tugas 18",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2025-02-01 13:51:00",
+        "tanggal_dibuat": "2023-04-11 09:49:00"
+    },
+    {
+        "id_homework": "HW272",
+        "nama_tugas": "Jaringan Komputer – Tugas 68",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2023-12-04 17:24:00",
+        "tanggal_dibuat": "2023-01-08 10:32:00"
+    },
+    {
+        "id_homework": "HW273",
+        "nama_tugas": "Sistem Operasi – Tugas 71",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2025-06-04 08:54:00",
+        "tanggal_dibuat": "2023-08-07 18:40:00"
+    },
+    {
+        "id_homework": "HW274",
+        "nama_tugas": "Keamanan Informasi – Tugas 87",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2023-06-23 16:50:00",
+        "tanggal_dibuat": "2023-06-21 16:09:00"
+    },
+    {
+        "id_homework": "HW275",
+        "nama_tugas": "Basis Data – Tugas 77",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2023-06-25 09:05:00",
+        "tanggal_dibuat": "2025-12-15 08:40:00"
+    },
+    {
+        "id_homework": "HW276",
+        "nama_tugas": "Basis Data – Tugas 63",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2024-06-14 17:55:00",
+        "tanggal_dibuat": "2024-05-09 18:40:00"
+    },
+    {
+        "id_homework": "HW277",
+        "nama_tugas": "Pemrograman Web – Tugas 59",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2025-08-17 22:22:00",
+        "tanggal_dibuat": "2025-07-08 16:52:00"
+    },
+    {
+        "id_homework": "HW278",
+        "nama_tugas": "Pemrograman Mobile – Tugas 50",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2023-02-13 08:32:00",
+        "tanggal_dibuat": "2025-04-03 13:09:00"
+    },
+    {
+        "id_homework": "HW279",
+        "nama_tugas": "Basis Data – Tugas 44",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2023-07-12 11:42:00",
+        "tanggal_dibuat": "2024-09-10 16:17:00"
+    },
+    {
+        "id_homework": "HW280",
+        "nama_tugas": "Pemrograman Web – Tugas 15",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2024-02-09 08:38:00",
+        "tanggal_dibuat": "2025-11-08 14:18:00"
+    },
+    {
+        "id_homework": "HW281",
+        "nama_tugas": "Keamanan Informasi – Tugas 94",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2024-01-30 18:46:00",
+        "tanggal_dibuat": "2023-12-11 08:36:00"
+    },
+    {
+        "id_homework": "HW282",
+        "nama_tugas": "Pemrograman Web – Tugas 50",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2025-05-31 13:17:00",
+        "tanggal_dibuat": "2023-04-29 22:14:00"
+    },
+    {
+        "id_homework": "HW283",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 33",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2025-11-07 14:06:00",
+        "tanggal_dibuat": "2023-12-29 14:12:00"
+    },
+    {
+        "id_homework": "HW284",
+        "nama_tugas": "Pemrograman Web – Tugas 13",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2024-09-26 23:19:00",
+        "tanggal_dibuat": "2023-04-26 14:46:00"
+    },
+    {
+        "id_homework": "HW285",
+        "nama_tugas": "Sistem Operasi – Tugas 21",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-02-13 21:37:00",
+        "tanggal_dibuat": "2024-11-01 22:39:00"
+    },
+    {
+        "id_homework": "HW286",
+        "nama_tugas": "Pemrograman Web – Tugas 100",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2024-06-13 20:49:00",
+        "tanggal_dibuat": "2024-11-10 07:29:00"
+    },
+    {
+        "id_homework": "HW287",
+        "nama_tugas": "Pemrograman Mobile – Tugas 87",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2023-12-08 20:03:00",
+        "tanggal_dibuat": "2023-06-17 14:34:00"
+    },
+    {
+        "id_homework": "HW288",
+        "nama_tugas": "Basis Data – Tugas 30",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2023-05-19 23:25:00",
+        "tanggal_dibuat": "2023-09-29 13:24:00"
+    },
+    {
+        "id_homework": "HW289",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 21",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2024-08-07 15:00:00",
+        "tanggal_dibuat": "2024-06-23 21:58:00"
+    },
+    {
+        "id_homework": "HW290",
+        "nama_tugas": "Struktur Data – Tugas 74",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2023-01-05 12:20:00",
+        "tanggal_dibuat": "2025-01-12 19:07:00"
+    },
+    {
+        "id_homework": "HW291",
+        "nama_tugas": "Jaringan Komputer – Tugas 32",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2025-12-31 09:15:00",
+        "tanggal_dibuat": "2023-07-06 07:25:00"
+    },
+    {
+        "id_homework": "HW292",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 18",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2025-12-09 22:32:00",
+        "tanggal_dibuat": "2025-04-10 22:23:00"
+    },
+    {
+        "id_homework": "HW293",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 47",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2023-01-19 14:49:00",
+        "tanggal_dibuat": "2025-12-28 13:02:00"
+    },
+    {
+        "id_homework": "HW294",
+        "nama_tugas": "Struktur Data – Tugas 50",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-05-06 19:32:00",
+        "tanggal_dibuat": "2024-10-09 08:26:00"
+    },
+    {
+        "id_homework": "HW295",
+        "nama_tugas": "Basis Data – Tugas 41",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2024-10-04 22:47:00",
+        "tanggal_dibuat": "2024-10-21 08:44:00"
+    },
+    {
+        "id_homework": "HW296",
+        "nama_tugas": "Jaringan Komputer – Tugas 100",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2025-12-03 21:45:00",
+        "tanggal_dibuat": "2024-09-18 22:30:00"
+    },
+    {
+        "id_homework": "HW297",
+        "nama_tugas": "Keamanan Informasi – Tugas 87",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-01-28 20:01:00",
+        "tanggal_dibuat": "2023-02-23 07:01:00"
+    },
+    {
+        "id_homework": "HW298",
+        "nama_tugas": "Keamanan Informasi – Tugas 80",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2023-12-28 08:20:00",
+        "tanggal_dibuat": "2023-05-02 10:23:00"
+    },
+    {
+        "id_homework": "HW299",
+        "nama_tugas": "Basis Data – Tugas 16",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2025-12-22 16:51:00",
+        "tanggal_dibuat": "2024-11-29 18:08:00"
+    },
+    {
+        "id_homework": "HW300",
+        "nama_tugas": "Pemrograman Web – Tugas 36",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2024-08-29 20:26:00",
+        "tanggal_dibuat": "2025-12-14 15:34:00"
+    },
+    {
+        "id_homework": "HW301",
+        "nama_tugas": "Pemrograman Mobile – Tugas 51",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2024-06-02 15:29:00",
+        "tanggal_dibuat": "2023-11-19 07:48:00"
+    },
+    {
+        "id_homework": "HW302",
+        "nama_tugas": "Pemrograman Mobile – Tugas 39",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2023-09-23 11:42:00",
+        "tanggal_dibuat": "2024-01-22 08:02:00"
+    },
+    {
+        "id_homework": "HW303",
+        "nama_tugas": "Basis Data – Tugas 78",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2023-08-11 11:22:00",
+        "tanggal_dibuat": "2025-04-15 18:18:00"
+    },
+    {
+        "id_homework": "HW304",
+        "nama_tugas": "Keamanan Informasi – Tugas 42",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2024-08-23 18:48:00",
+        "tanggal_dibuat": "2024-04-30 09:17:00"
+    },
+    {
+        "id_homework": "HW305",
+        "nama_tugas": "Pemrograman Mobile – Tugas 47",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2024-04-11 21:41:00",
+        "tanggal_dibuat": "2024-07-10 15:08:00"
+    },
+    {
+        "id_homework": "HW306",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 62",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2024-06-04 11:17:00",
+        "tanggal_dibuat": "2024-04-14 09:31:00"
+    },
+    {
+        "id_homework": "HW307",
+        "nama_tugas": "Sistem Operasi – Tugas 28",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2025-05-22 08:57:00",
+        "tanggal_dibuat": "2025-09-19 16:04:00"
+    },
+    {
+        "id_homework": "HW308",
+        "nama_tugas": "Struktur Data – Tugas 74",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2024-07-16 20:25:00",
+        "tanggal_dibuat": "2023-08-07 17:18:00"
+    },
+    {
+        "id_homework": "HW309",
+        "nama_tugas": "Jaringan Komputer – Tugas 27",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2025-08-24 12:07:00",
+        "tanggal_dibuat": "2025-09-16 22:27:00"
+    },
+    {
+        "id_homework": "HW310",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 9",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2023-02-18 12:26:00",
+        "tanggal_dibuat": "2024-07-17 21:31:00"
+    },
+    {
+        "id_homework": "HW311",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 16",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2025-02-23 11:25:00",
+        "tanggal_dibuat": "2023-12-21 18:58:00"
+    },
+    {
+        "id_homework": "HW312",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 29",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2025-12-28 23:03:00",
+        "tanggal_dibuat": "2024-05-07 19:41:00"
+    },
+    {
+        "id_homework": "HW313",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 34",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2024-08-09 14:52:00",
+        "tanggal_dibuat": "2025-10-19 08:29:00"
+    },
+    {
+        "id_homework": "HW314",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 57",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2025-03-17 08:20:00",
+        "tanggal_dibuat": "2024-09-08 14:59:00"
+    },
+    {
+        "id_homework": "HW315",
+        "nama_tugas": "Jaringan Komputer – Tugas 82",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2024-05-04 19:27:00",
+        "tanggal_dibuat": "2023-04-12 15:20:00"
+    },
+    {
+        "id_homework": "HW316",
+        "nama_tugas": "Jaringan Komputer – Tugas 2",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2023-05-21 17:41:00",
+        "tanggal_dibuat": "2023-02-07 17:40:00"
+    },
+    {
+        "id_homework": "HW317",
+        "nama_tugas": "Basis Data – Tugas 60",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2023-03-21 11:33:00",
+        "tanggal_dibuat": "2024-11-28 19:42:00"
+    },
+    {
+        "id_homework": "HW318",
+        "nama_tugas": "Keamanan Informasi – Tugas 28",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2025-05-05 17:17:00",
+        "tanggal_dibuat": "2023-12-14 21:11:00"
+    },
+    {
+        "id_homework": "HW319",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 70",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2023-02-15 12:46:00",
+        "tanggal_dibuat": "2025-01-24 14:02:00"
+    },
+    {
+        "id_homework": "HW320",
+        "nama_tugas": "Basis Data – Tugas 34",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2024-03-25 18:54:00",
+        "tanggal_dibuat": "2025-09-02 18:10:00"
+    },
+    {
+        "id_homework": "HW321",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 76",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2024-02-29 08:41:00",
+        "tanggal_dibuat": "2023-10-22 13:05:00"
+    },
+    {
+        "id_homework": "HW322",
+        "nama_tugas": "Pemrograman Mobile – Tugas 32",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2025-09-13 14:33:00",
+        "tanggal_dibuat": "2023-05-22 07:04:00"
+    },
+    {
+        "id_homework": "HW323",
+        "nama_tugas": "Jaringan Komputer – Tugas 83",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2024-12-08 16:58:00",
+        "tanggal_dibuat": "2024-11-08 20:47:00"
+    },
+    {
+        "id_homework": "HW324",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 56",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2023-12-03 22:36:00",
+        "tanggal_dibuat": "2024-03-29 14:50:00"
+    },
+    {
+        "id_homework": "HW325",
+        "nama_tugas": "Basis Data – Tugas 82",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2024-09-07 16:57:00",
+        "tanggal_dibuat": "2025-12-21 18:37:00"
+    },
+    {
+        "id_homework": "HW326",
+        "nama_tugas": "Pemrograman Mobile – Tugas 50",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2024-01-12 12:43:00",
+        "tanggal_dibuat": "2024-10-21 16:04:00"
+    },
+    {
+        "id_homework": "HW327",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 62",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2025-04-29 11:29:00",
+        "tanggal_dibuat": "2023-05-02 13:30:00"
+    },
+    {
+        "id_homework": "HW328",
+        "nama_tugas": "Sistem Operasi – Tugas 15",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-05-23 21:13:00",
+        "tanggal_dibuat": "2024-10-22 21:41:00"
+    },
+    {
+        "id_homework": "HW329",
+        "nama_tugas": "Jaringan Komputer – Tugas 95",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2024-08-14 10:36:00",
+        "tanggal_dibuat": "2024-11-23 20:54:00"
+    },
+    {
+        "id_homework": "HW330",
+        "nama_tugas": "Struktur Data – Tugas 83",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2024-02-05 13:11:00",
+        "tanggal_dibuat": "2023-06-02 10:31:00"
+    },
+    {
+        "id_homework": "HW331",
+        "nama_tugas": "Sistem Operasi – Tugas 26",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2025-08-06 18:36:00",
+        "tanggal_dibuat": "2025-02-20 11:00:00"
+    },
+    {
+        "id_homework": "HW332",
+        "nama_tugas": "Keamanan Informasi – Tugas 70",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2023-07-12 18:53:00",
+        "tanggal_dibuat": "2024-12-20 21:10:00"
+    },
+    {
+        "id_homework": "HW333",
+        "nama_tugas": "Struktur Data – Tugas 38",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2024-05-06 13:48:00",
+        "tanggal_dibuat": "2023-09-23 17:32:00"
+    },
+    {
+        "id_homework": "HW334",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 86",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2024-05-31 14:08:00",
+        "tanggal_dibuat": "2024-05-22 08:37:00"
+    },
+    {
+        "id_homework": "HW335",
+        "nama_tugas": "Pemrograman Mobile – Tugas 75",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2024-11-16 14:56:00",
+        "tanggal_dibuat": "2024-03-26 17:12:00"
+    },
+    {
+        "id_homework": "HW336",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 75",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2025-01-08 17:04:00",
+        "tanggal_dibuat": "2023-12-19 19:39:00"
+    },
+    {
+        "id_homework": "HW337",
+        "nama_tugas": "Pemrograman Mobile – Tugas 15",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2025-10-04 16:22:00",
+        "tanggal_dibuat": "2025-05-02 19:19:00"
+    },
+    {
+        "id_homework": "HW338",
+        "nama_tugas": "Sistem Operasi – Tugas 64",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2023-05-23 12:23:00",
+        "tanggal_dibuat": "2024-03-14 07:09:00"
+    },
+    {
+        "id_homework": "HW339",
+        "nama_tugas": "Keamanan Informasi – Tugas 95",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-11-12 21:56:00",
+        "tanggal_dibuat": "2023-01-07 15:43:00"
+    },
+    {
+        "id_homework": "HW340",
+        "nama_tugas": "Pemrograman Mobile – Tugas 94",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2023-01-17 23:28:00",
+        "tanggal_dibuat": "2024-02-15 22:28:00"
+    },
+    {
+        "id_homework": "HW341",
+        "nama_tugas": "Keamanan Informasi – Tugas 11",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2024-06-28 21:46:00",
+        "tanggal_dibuat": "2024-03-10 13:21:00"
+    },
+    {
+        "id_homework": "HW342",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 29",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2023-02-10 14:18:00",
+        "tanggal_dibuat": "2024-05-08 21:50:00"
+    },
+    {
+        "id_homework": "HW343",
+        "nama_tugas": "Pemrograman Mobile – Tugas 86",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2024-03-05 10:23:00",
+        "tanggal_dibuat": "2023-08-06 11:13:00"
+    },
+    {
+        "id_homework": "HW344",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 58",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2023-12-24 16:27:00",
+        "tanggal_dibuat": "2025-04-10 20:10:00"
+    },
+    {
+        "id_homework": "HW345",
+        "nama_tugas": "Jaringan Komputer – Tugas 25",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2024-06-02 15:27:00",
+        "tanggal_dibuat": "2023-11-11 09:19:00"
+    },
+    {
+        "id_homework": "HW346",
+        "nama_tugas": "Jaringan Komputer – Tugas 33",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2024-10-25 12:33:00",
+        "tanggal_dibuat": "2024-08-09 17:39:00"
+    },
+    {
+        "id_homework": "HW347",
+        "nama_tugas": "Struktur Data – Tugas 55",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2025-02-02 11:10:00",
+        "tanggal_dibuat": "2024-10-31 09:19:00"
+    },
+    {
+        "id_homework": "HW348",
+        "nama_tugas": "Sistem Operasi – Tugas 42",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2023-02-03 18:22:00",
+        "tanggal_dibuat": "2023-08-05 11:09:00"
+    },
+    {
+        "id_homework": "HW349",
+        "nama_tugas": "Pemrograman Web – Tugas 39",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2023-07-29 09:29:00",
+        "tanggal_dibuat": "2025-12-10 15:00:00"
+    },
+    {
+        "id_homework": "HW350",
+        "nama_tugas": "Sistem Operasi – Tugas 77",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2023-03-26 14:34:00",
+        "tanggal_dibuat": "2023-09-07 16:21:00"
+    },
+    {
+        "id_homework": "HW351",
+        "nama_tugas": "Basis Data – Tugas 48",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2023-11-09 17:58:00",
+        "tanggal_dibuat": "2025-11-18 08:27:00"
+    },
+    {
+        "id_homework": "HW352",
+        "nama_tugas": "Pemrograman Web – Tugas 13",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2023-09-02 10:03:00",
+        "tanggal_dibuat": "2023-11-15 16:51:00"
+    },
+    {
+        "id_homework": "HW353",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 88",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2023-04-07 16:09:00",
+        "tanggal_dibuat": "2024-11-12 11:20:00"
+    },
+    {
+        "id_homework": "HW354",
+        "nama_tugas": "Sistem Operasi – Tugas 66",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-06-30 08:13:00",
+        "tanggal_dibuat": "2023-10-27 16:03:00"
+    },
+    {
+        "id_homework": "HW355",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 87",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2025-04-11 22:11:00",
+        "tanggal_dibuat": "2024-08-09 12:49:00"
+    },
+    {
+        "id_homework": "HW356",
+        "nama_tugas": "Jaringan Komputer – Tugas 5",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2024-02-07 18:37:00",
+        "tanggal_dibuat": "2025-07-15 14:27:00"
+    },
+    {
+        "id_homework": "HW357",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 62",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2024-09-30 18:06:00",
+        "tanggal_dibuat": "2023-11-08 21:13:00"
+    },
+    {
+        "id_homework": "HW358",
+        "nama_tugas": "Sistem Operasi – Tugas 65",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-02-19 09:56:00",
+        "tanggal_dibuat": "2025-10-06 12:34:00"
+    },
+    {
+        "id_homework": "HW359",
+        "nama_tugas": "Keamanan Informasi – Tugas 58",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-09-03 10:41:00",
+        "tanggal_dibuat": "2025-03-14 12:23:00"
+    },
+    {
+        "id_homework": "HW360",
+        "nama_tugas": "Struktur Data – Tugas 5",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2025-11-16 18:00:00",
+        "tanggal_dibuat": "2024-10-04 13:47:00"
+    },
+    {
+        "id_homework": "HW361",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 30",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2024-01-16 08:23:00",
+        "tanggal_dibuat": "2024-07-07 11:30:00"
+    },
+    {
+        "id_homework": "HW362",
+        "nama_tugas": "Pemrograman Web – Tugas 81",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2024-12-06 20:25:00",
+        "tanggal_dibuat": "2024-08-21 18:00:00"
+    },
+    {
+        "id_homework": "HW363",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 84",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2024-10-01 22:43:00",
+        "tanggal_dibuat": "2025-09-11 09:48:00"
+    },
+    {
+        "id_homework": "HW364",
+        "nama_tugas": "Struktur Data – Tugas 41",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2023-03-31 23:56:00",
+        "tanggal_dibuat": "2024-03-02 14:21:00"
+    },
+    {
+        "id_homework": "HW365",
+        "nama_tugas": "Basis Data – Tugas 67",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2023-08-05 12:01:00",
+        "tanggal_dibuat": "2025-05-02 10:40:00"
+    },
+    {
+        "id_homework": "HW366",
+        "nama_tugas": "Sistem Operasi – Tugas 41",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-11-08 20:21:00",
+        "tanggal_dibuat": "2023-12-05 15:22:00"
+    },
+    {
+        "id_homework": "HW367",
+        "nama_tugas": "Keamanan Informasi – Tugas 79",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2023-01-06 09:10:00",
+        "tanggal_dibuat": "2025-02-18 16:53:00"
+    },
+    {
+        "id_homework": "HW368",
+        "nama_tugas": "Jaringan Komputer – Tugas 38",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2025-08-23 09:39:00",
+        "tanggal_dibuat": "2025-04-14 13:54:00"
+    },
+    {
+        "id_homework": "HW369",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 95",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2024-11-27 10:56:00",
+        "tanggal_dibuat": "2025-08-21 22:58:00"
+    },
+    {
+        "id_homework": "HW370",
+        "nama_tugas": "Keamanan Informasi – Tugas 40",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2025-04-11 14:29:00",
+        "tanggal_dibuat": "2023-09-16 12:21:00"
+    },
+    {
+        "id_homework": "HW371",
+        "nama_tugas": "Struktur Data – Tugas 44",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2024-05-22 19:25:00",
+        "tanggal_dibuat": "2023-05-21 18:52:00"
+    },
+    {
+        "id_homework": "HW372",
+        "nama_tugas": "Keamanan Informasi – Tugas 62",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2023-08-08 23:17:00",
+        "tanggal_dibuat": "2025-01-21 11:23:00"
+    },
+    {
+        "id_homework": "HW373",
+        "nama_tugas": "Jaringan Komputer – Tugas 22",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2023-10-20 09:08:00",
+        "tanggal_dibuat": "2023-03-16 07:06:00"
+    },
+    {
+        "id_homework": "HW374",
+        "nama_tugas": "Keamanan Informasi – Tugas 2",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-04-26 10:14:00",
+        "tanggal_dibuat": "2023-09-09 14:18:00"
+    },
+    {
+        "id_homework": "HW375",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 52",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2023-08-23 14:12:00",
+        "tanggal_dibuat": "2023-04-07 09:10:00"
+    },
+    {
+        "id_homework": "HW376",
+        "nama_tugas": "Basis Data – Tugas 90",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2023-01-28 10:28:00",
+        "tanggal_dibuat": "2024-02-12 20:53:00"
+    },
+    {
+        "id_homework": "HW377",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 40",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2024-05-14 22:00:00",
+        "tanggal_dibuat": "2023-04-17 18:26:00"
+    },
+    {
+        "id_homework": "HW378",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 23",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2025-08-08 14:34:00",
+        "tanggal_dibuat": "2023-11-29 09:05:00"
+    },
+    {
+        "id_homework": "HW379",
+        "nama_tugas": "Jaringan Komputer – Tugas 95",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2024-02-08 13:06:00",
+        "tanggal_dibuat": "2025-02-28 10:36:00"
+    },
+    {
+        "id_homework": "HW380",
+        "nama_tugas": "Jaringan Komputer – Tugas 34",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2025-07-31 18:04:00",
+        "tanggal_dibuat": "2025-09-10 18:58:00"
+    },
+    {
+        "id_homework": "HW381",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 26",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2025-11-20 21:12:00",
+        "tanggal_dibuat": "2025-02-10 16:57:00"
+    },
+    {
+        "id_homework": "HW382",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 21",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2024-06-20 10:45:00",
+        "tanggal_dibuat": "2025-12-28 14:56:00"
+    },
+    {
+        "id_homework": "HW383",
+        "nama_tugas": "Struktur Data – Tugas 14",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2024-07-12 11:04:00",
+        "tanggal_dibuat": "2025-05-09 08:11:00"
+    },
+    {
+        "id_homework": "HW384",
+        "nama_tugas": "Jaringan Komputer – Tugas 90",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2025-02-20 23:06:00",
+        "tanggal_dibuat": "2025-11-22 19:00:00"
+    },
+    {
+        "id_homework": "HW385",
+        "nama_tugas": "Basis Data – Tugas 83",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2023-12-02 17:44:00",
+        "tanggal_dibuat": "2024-08-19 12:49:00"
+    },
+    {
+        "id_homework": "HW386",
+        "nama_tugas": "Keamanan Informasi – Tugas 72",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2024-01-17 14:28:00",
+        "tanggal_dibuat": "2024-08-29 21:00:00"
+    },
+    {
+        "id_homework": "HW387",
+        "nama_tugas": "Keamanan Informasi – Tugas 20",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2024-11-14 23:40:00",
+        "tanggal_dibuat": "2025-08-13 17:33:00"
+    },
+    {
+        "id_homework": "HW388",
+        "nama_tugas": "Keamanan Informasi – Tugas 69",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2023-08-17 12:38:00",
+        "tanggal_dibuat": "2023-07-11 21:37:00"
+    },
+    {
+        "id_homework": "HW389",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 95",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2023-07-30 15:56:00",
+        "tanggal_dibuat": "2024-02-19 12:09:00"
+    },
+    {
+        "id_homework": "HW390",
+        "nama_tugas": "Jaringan Komputer – Tugas 17",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2024-12-15 08:40:00",
+        "tanggal_dibuat": "2024-04-21 19:07:00"
+    },
+    {
+        "id_homework": "HW391",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 60",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2023-02-23 08:35:00",
+        "tanggal_dibuat": "2025-02-24 16:59:00"
+    },
+    {
+        "id_homework": "HW392",
+        "nama_tugas": "Basis Data – Tugas 12",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2024-04-19 19:26:00",
+        "tanggal_dibuat": "2023-08-11 12:02:00"
+    },
+    {
+        "id_homework": "HW393",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 21",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2025-08-08 21:06:00",
+        "tanggal_dibuat": "2023-04-10 11:51:00"
+    },
+    {
+        "id_homework": "HW394",
+        "nama_tugas": "Basis Data – Tugas 70",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2023-05-30 22:21:00",
+        "tanggal_dibuat": "2025-01-31 09:52:00"
+    },
+    {
+        "id_homework": "HW395",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 89",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2023-08-17 16:46:00",
+        "tanggal_dibuat": "2025-06-17 17:14:00"
+    },
+    {
+        "id_homework": "HW396",
+        "nama_tugas": "Struktur Data – Tugas 51",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-11-17 23:31:00",
+        "tanggal_dibuat": "2024-08-19 20:01:00"
+    },
+    {
+        "id_homework": "HW397",
+        "nama_tugas": "Keamanan Informasi – Tugas 1",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-02-27 16:30:00",
+        "tanggal_dibuat": "2025-12-14 08:36:00"
+    },
+    {
+        "id_homework": "HW398",
+        "nama_tugas": "Basis Data – Tugas 58",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2023-11-24 08:59:00",
+        "tanggal_dibuat": "2025-05-17 12:56:00"
+    },
+    {
+        "id_homework": "HW399",
+        "nama_tugas": "Pemrograman Mobile – Tugas 29",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2024-07-24 14:48:00",
+        "tanggal_dibuat": "2025-05-25 22:05:00"
+    },
+    {
+        "id_homework": "HW400",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 39",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2024-10-14 15:51:00",
+        "tanggal_dibuat": "2025-10-24 07:16:00"
+    },
+    {
+        "id_homework": "HW401",
+        "nama_tugas": "Pemrograman Web – Tugas 54",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2025-03-17 10:53:00",
+        "tanggal_dibuat": "2024-09-17 08:29:00"
+    },
+    {
+        "id_homework": "HW402",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 51",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2025-02-19 17:50:00",
+        "tanggal_dibuat": "2023-10-25 07:34:00"
+    },
+    {
+        "id_homework": "HW403",
+        "nama_tugas": "Pemrograman Web – Tugas 85",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2024-01-18 10:27:00",
+        "tanggal_dibuat": "2024-11-14 13:47:00"
+    },
+    {
+        "id_homework": "HW404",
+        "nama_tugas": "Pemrograman Web – Tugas 77",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2023-08-04 10:32:00",
+        "tanggal_dibuat": "2025-06-18 16:16:00"
+    },
+    {
+        "id_homework": "HW405",
+        "nama_tugas": "Keamanan Informasi – Tugas 95",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-02-09 18:25:00",
+        "tanggal_dibuat": "2023-07-01 19:20:00"
+    },
+    {
+        "id_homework": "HW406",
+        "nama_tugas": "Struktur Data – Tugas 3",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-11-21 16:51:00",
+        "tanggal_dibuat": "2025-05-09 15:03:00"
+    },
+    {
+        "id_homework": "HW407",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 48",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2025-07-07 10:30:00",
+        "tanggal_dibuat": "2024-03-05 19:27:00"
+    },
+    {
+        "id_homework": "HW408",
+        "nama_tugas": "Pemrograman Mobile – Tugas 48",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2023-06-28 08:12:00",
+        "tanggal_dibuat": "2024-10-23 21:29:00"
+    },
+    {
+        "id_homework": "HW409",
+        "nama_tugas": "Pemrograman Web – Tugas 89",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2023-12-05 19:19:00",
+        "tanggal_dibuat": "2024-05-07 11:34:00"
+    },
+    {
+        "id_homework": "HW410",
+        "nama_tugas": "Pemrograman Web – Tugas 49",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2023-09-07 15:30:00",
+        "tanggal_dibuat": "2023-07-09 21:13:00"
+    },
+    {
+        "id_homework": "HW411",
+        "nama_tugas": "Keamanan Informasi – Tugas 28",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2025-08-07 17:03:00",
+        "tanggal_dibuat": "2024-05-20 08:40:00"
+    },
+    {
+        "id_homework": "HW412",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 80",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2023-04-29 15:43:00",
+        "tanggal_dibuat": "2024-12-18 21:58:00"
+    },
+    {
+        "id_homework": "HW413",
+        "nama_tugas": "Keamanan Informasi – Tugas 38",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2024-01-07 22:37:00",
+        "tanggal_dibuat": "2024-07-24 14:17:00"
+    },
+    {
+        "id_homework": "HW414",
+        "nama_tugas": "Jaringan Komputer – Tugas 54",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2025-11-11 12:05:00",
+        "tanggal_dibuat": "2023-09-18 14:59:00"
+    },
+    {
+        "id_homework": "HW415",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 35",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2023-11-11 11:18:00",
+        "tanggal_dibuat": "2024-11-09 19:52:00"
+    },
+    {
+        "id_homework": "HW416",
+        "nama_tugas": "Pemrograman Web – Tugas 55",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2025-12-24 21:07:00",
+        "tanggal_dibuat": "2025-10-21 13:38:00"
+    },
+    {
+        "id_homework": "HW417",
+        "nama_tugas": "Pemrograman Web – Tugas 72",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2024-02-05 19:28:00",
+        "tanggal_dibuat": "2025-08-05 16:22:00"
+    },
+    {
+        "id_homework": "HW418",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 18",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2024-06-20 17:34:00",
+        "tanggal_dibuat": "2025-02-06 08:44:00"
+    },
+    {
+        "id_homework": "HW419",
+        "nama_tugas": "Pemrograman Mobile – Tugas 70",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2025-01-31 19:02:00",
+        "tanggal_dibuat": "2024-06-19 17:44:00"
+    },
+    {
+        "id_homework": "HW420",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 14",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2023-05-31 16:54:00",
+        "tanggal_dibuat": "2024-03-16 14:19:00"
+    },
+    {
+        "id_homework": "HW421",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 60",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2023-11-15 14:14:00",
+        "tanggal_dibuat": "2024-06-26 11:37:00"
+    },
+    {
+        "id_homework": "HW422",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 56",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2023-09-28 22:48:00",
+        "tanggal_dibuat": "2025-09-22 21:35:00"
+    },
+    {
+        "id_homework": "HW423",
+        "nama_tugas": "Sistem Operasi – Tugas 64",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-07-28 20:28:00",
+        "tanggal_dibuat": "2025-12-06 21:53:00"
+    },
+    {
+        "id_homework": "HW424",
+        "nama_tugas": "Keamanan Informasi – Tugas 22",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2023-10-31 14:25:00",
+        "tanggal_dibuat": "2023-10-12 21:49:00"
+    },
+    {
+        "id_homework": "HW425",
+        "nama_tugas": "Keamanan Informasi – Tugas 29",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2025-11-04 09:06:00",
+        "tanggal_dibuat": "2023-09-09 22:18:00"
+    },
+    {
+        "id_homework": "HW426",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 8",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2025-12-30 13:35:00",
+        "tanggal_dibuat": "2023-11-02 19:48:00"
+    },
+    {
+        "id_homework": "HW427",
+        "nama_tugas": "Jaringan Komputer – Tugas 45",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2023-09-18 09:30:00",
+        "tanggal_dibuat": "2025-07-15 09:46:00"
+    },
+    {
+        "id_homework": "HW428",
+        "nama_tugas": "Struktur Data – Tugas 52",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2023-04-11 18:39:00",
+        "tanggal_dibuat": "2025-05-18 12:33:00"
+    },
+    {
+        "id_homework": "HW429",
+        "nama_tugas": "Basis Data – Tugas 17",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-04-24 15:43:00",
+        "tanggal_dibuat": "2025-05-31 14:54:00"
+    },
+    {
+        "id_homework": "HW430",
+        "nama_tugas": "Pemrograman Mobile – Tugas 29",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2023-08-18 15:11:00",
+        "tanggal_dibuat": "2023-02-17 14:31:00"
+    },
+    {
+        "id_homework": "HW431",
+        "nama_tugas": "Jaringan Komputer – Tugas 53",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2025-06-07 12:22:00",
+        "tanggal_dibuat": "2023-10-12 20:31:00"
+    },
+    {
+        "id_homework": "HW432",
+        "nama_tugas": "Basis Data – Tugas 16",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-04-28 23:41:00",
+        "tanggal_dibuat": "2023-02-12 17:36:00"
+    },
+    {
+        "id_homework": "HW433",
+        "nama_tugas": "Keamanan Informasi – Tugas 57",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2025-09-03 14:40:00",
+        "tanggal_dibuat": "2023-11-28 22:03:00"
+    },
+    {
+        "id_homework": "HW434",
+        "nama_tugas": "Sistem Operasi – Tugas 84",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2023-01-13 15:44:00",
+        "tanggal_dibuat": "2025-09-26 20:25:00"
+    },
+    {
+        "id_homework": "HW435",
+        "nama_tugas": "Jaringan Komputer – Tugas 14",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2024-02-03 09:09:00",
+        "tanggal_dibuat": "2025-07-08 09:57:00"
+    },
+    {
+        "id_homework": "HW436",
+        "nama_tugas": "Pemrograman Web – Tugas 9",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2024-08-25 17:35:00",
+        "tanggal_dibuat": "2024-04-09 13:58:00"
+    },
+    {
+        "id_homework": "HW437",
+        "nama_tugas": "Keamanan Informasi – Tugas 52",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2025-01-09 15:46:00",
+        "tanggal_dibuat": "2023-07-27 12:45:00"
+    },
+    {
+        "id_homework": "HW438",
+        "nama_tugas": "Jaringan Komputer – Tugas 1",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2023-02-22 09:50:00",
+        "tanggal_dibuat": "2023-08-04 21:18:00"
+    },
+    {
+        "id_homework": "HW439",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 52",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2024-10-04 15:48:00",
+        "tanggal_dibuat": "2025-03-06 14:45:00"
+    },
+    {
+        "id_homework": "HW440",
+        "nama_tugas": "Struktur Data – Tugas 61",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2023-09-02 23:37:00",
+        "tanggal_dibuat": "2023-04-22 11:08:00"
+    },
+    {
+        "id_homework": "HW441",
+        "nama_tugas": "Pemrograman Mobile – Tugas 4",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2025-10-21 20:34:00",
+        "tanggal_dibuat": "2024-05-25 19:39:00"
+    },
+    {
+        "id_homework": "HW442",
+        "nama_tugas": "Struktur Data – Tugas 1",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2024-04-18 09:03:00",
+        "tanggal_dibuat": "2025-10-31 13:37:00"
+    },
+    {
+        "id_homework": "HW443",
+        "nama_tugas": "Pemrograman Mobile – Tugas 12",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2023-08-28 20:40:00",
+        "tanggal_dibuat": "2023-10-04 18:39:00"
+    },
+    {
+        "id_homework": "HW444",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 91",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2023-01-03 19:24:00",
+        "tanggal_dibuat": "2023-05-24 07:55:00"
+    },
+    {
+        "id_homework": "HW445",
+        "nama_tugas": "Pemrograman Mobile – Tugas 68",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2023-10-10 23:40:00",
+        "tanggal_dibuat": "2025-10-18 09:50:00"
+    },
+    {
+        "id_homework": "HW446",
+        "nama_tugas": "Basis Data – Tugas 25",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2024-01-20 16:23:00",
+        "tanggal_dibuat": "2024-08-14 11:35:00"
+    },
+    {
+        "id_homework": "HW447",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 32",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2023-12-07 10:45:00",
+        "tanggal_dibuat": "2023-08-10 10:06:00"
+    },
+    {
+        "id_homework": "HW448",
+        "nama_tugas": "Pemrograman Mobile – Tugas 71",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2024-09-15 11:04:00",
+        "tanggal_dibuat": "2025-11-07 09:41:00"
+    },
+    {
+        "id_homework": "HW449",
+        "nama_tugas": "Pemrograman Mobile – Tugas 48",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2025-04-30 12:30:00",
+        "tanggal_dibuat": "2024-08-13 16:40:00"
+    },
+    {
+        "id_homework": "HW450",
+        "nama_tugas": "Jaringan Komputer – Tugas 97",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2023-11-12 16:57:00",
+        "tanggal_dibuat": "2024-09-28 19:05:00"
+    },
+    {
+        "id_homework": "HW451",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 68",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2024-12-20 13:18:00",
+        "tanggal_dibuat": "2025-07-18 19:30:00"
+    },
+    {
+        "id_homework": "HW452",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 39",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2025-05-13 20:30:00",
+        "tanggal_dibuat": "2023-03-26 12:06:00"
+    },
+    {
+        "id_homework": "HW453",
+        "nama_tugas": "Pemrograman Mobile – Tugas 8",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2023-11-20 14:28:00",
+        "tanggal_dibuat": "2023-09-06 18:48:00"
+    },
+    {
+        "id_homework": "HW454",
+        "nama_tugas": "Struktur Data – Tugas 64",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2024-04-10 19:07:00",
+        "tanggal_dibuat": "2024-10-04 15:03:00"
+    },
+    {
+        "id_homework": "HW455",
+        "nama_tugas": "Pemrograman Mobile – Tugas 77",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2024-08-14 14:31:00",
+        "tanggal_dibuat": "2023-09-27 11:02:00"
+    },
+    {
+        "id_homework": "HW456",
+        "nama_tugas": "Basis Data – Tugas 55",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2025-03-09 17:41:00",
+        "tanggal_dibuat": "2025-03-04 19:35:00"
+    },
+    {
+        "id_homework": "HW457",
+        "nama_tugas": "Keamanan Informasi – Tugas 79",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2023-07-18 08:23:00",
+        "tanggal_dibuat": "2025-03-08 09:45:00"
+    },
+    {
+        "id_homework": "HW458",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 19",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2025-08-05 17:17:00",
+        "tanggal_dibuat": "2024-10-11 10:32:00"
+    },
+    {
+        "id_homework": "HW459",
+        "nama_tugas": "Keamanan Informasi – Tugas 86",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2023-11-03 22:32:00",
+        "tanggal_dibuat": "2023-11-07 09:22:00"
+    },
+    {
+        "id_homework": "HW460",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 15",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2025-12-19 09:16:00",
+        "tanggal_dibuat": "2023-04-30 17:52:00"
+    },
+    {
+        "id_homework": "HW461",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 94",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2023-11-20 12:30:00",
+        "tanggal_dibuat": "2024-09-13 19:55:00"
+    },
+    {
+        "id_homework": "HW462",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 8",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2024-10-28 23:34:00",
+        "tanggal_dibuat": "2023-07-16 11:52:00"
+    },
+    {
+        "id_homework": "HW463",
+        "nama_tugas": "Basis Data – Tugas 41",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2023-04-21 21:58:00",
+        "tanggal_dibuat": "2025-04-16 07:16:00"
+    },
+    {
+        "id_homework": "HW464",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 53",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2023-07-08 08:06:00",
+        "tanggal_dibuat": "2023-06-11 07:40:00"
+    },
+    {
+        "id_homework": "HW465",
+        "nama_tugas": "Basis Data – Tugas 100",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2024-05-11 20:33:00",
+        "tanggal_dibuat": "2023-09-04 07:07:00"
+    },
+    {
+        "id_homework": "HW466",
+        "nama_tugas": "Keamanan Informasi – Tugas 1",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2025-01-28 15:11:00",
+        "tanggal_dibuat": "2025-12-24 07:47:00"
+    },
+    {
+        "id_homework": "HW467",
+        "nama_tugas": "Struktur Data – Tugas 46",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2023-09-13 08:49:00",
+        "tanggal_dibuat": "2025-03-16 20:39:00"
+    },
+    {
+        "id_homework": "HW468",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 100",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2023-11-24 08:16:00",
+        "tanggal_dibuat": "2024-06-05 13:31:00"
+    },
+    {
+        "id_homework": "HW469",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 21",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2023-08-20 16:23:00",
+        "tanggal_dibuat": "2025-09-29 18:25:00"
+    },
+    {
+        "id_homework": "HW470",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 3",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2025-12-08 22:48:00",
+        "tanggal_dibuat": "2023-12-23 17:59:00"
+    },
+    {
+        "id_homework": "HW471",
+        "nama_tugas": "Pemrograman Web – Tugas 94",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2024-05-24 20:04:00",
+        "tanggal_dibuat": "2024-04-08 21:17:00"
+    },
+    {
+        "id_homework": "HW472",
+        "nama_tugas": "Struktur Data – Tugas 71",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-04-02 10:18:00",
+        "tanggal_dibuat": "2023-01-30 13:11:00"
+    },
+    {
+        "id_homework": "HW473",
+        "nama_tugas": "Pemrograman Web – Tugas 11",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2025-06-17 20:00:00",
+        "tanggal_dibuat": "2023-05-14 10:25:00"
+    },
+    {
+        "id_homework": "HW474",
+        "nama_tugas": "Basis Data – Tugas 74",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2025-02-22 18:24:00",
+        "tanggal_dibuat": "2023-08-22 09:43:00"
+    },
+    {
+        "id_homework": "HW475",
+        "nama_tugas": "Keamanan Informasi – Tugas 18",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-07-13 11:47:00",
+        "tanggal_dibuat": "2024-05-07 07:04:00"
+    },
+    {
+        "id_homework": "HW476",
+        "nama_tugas": "Pemrograman Mobile – Tugas 84",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2025-06-15 21:07:00",
+        "tanggal_dibuat": "2025-04-23 12:23:00"
+    },
+    {
+        "id_homework": "HW477",
+        "nama_tugas": "Pemrograman Mobile – Tugas 13",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2024-03-15 23:25:00",
+        "tanggal_dibuat": "2024-01-02 08:15:00"
+    },
+    {
+        "id_homework": "HW478",
+        "nama_tugas": "Pemrograman Mobile – Tugas 91",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2024-12-02 12:35:00",
+        "tanggal_dibuat": "2023-11-17 09:58:00"
+    },
+    {
+        "id_homework": "HW479",
+        "nama_tugas": "Basis Data – Tugas 13",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-10-04 20:58:00",
+        "tanggal_dibuat": "2023-08-22 07:26:00"
+    },
+    {
+        "id_homework": "HW480",
+        "nama_tugas": "Pemrograman Web – Tugas 94",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2025-08-30 09:44:00",
+        "tanggal_dibuat": "2024-12-28 22:32:00"
+    },
+    {
+        "id_homework": "HW481",
+        "nama_tugas": "Keamanan Informasi – Tugas 61",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-10-03 22:07:00",
+        "tanggal_dibuat": "2023-08-23 22:27:00"
+    },
+    {
+        "id_homework": "HW482",
+        "nama_tugas": "Sistem Operasi – Tugas 99",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2023-02-12 17:59:00",
+        "tanggal_dibuat": "2023-07-02 11:23:00"
+    },
+    {
+        "id_homework": "HW483",
+        "nama_tugas": "Pemrograman Web – Tugas 96",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2024-06-17 12:52:00",
+        "tanggal_dibuat": "2025-07-21 19:56:00"
+    },
+    {
+        "id_homework": "HW484",
+        "nama_tugas": "Pemrograman Mobile – Tugas 61",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2025-01-17 21:49:00",
+        "tanggal_dibuat": "2024-07-11 09:32:00"
+    },
+    {
+        "id_homework": "HW485",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 11",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2023-11-24 08:22:00",
+        "tanggal_dibuat": "2025-11-24 08:19:00"
+    },
+    {
+        "id_homework": "HW486",
+        "nama_tugas": "Struktur Data – Tugas 98",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2023-01-07 20:44:00",
+        "tanggal_dibuat": "2024-02-25 17:00:00"
+    },
+    {
+        "id_homework": "HW487",
+        "nama_tugas": "Pemrograman Mobile – Tugas 93",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2023-06-19 20:02:00",
+        "tanggal_dibuat": "2024-03-26 09:39:00"
+    },
+    {
+        "id_homework": "HW488",
+        "nama_tugas": "Sistem Operasi – Tugas 26",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-06-30 16:45:00",
+        "tanggal_dibuat": "2023-11-23 21:22:00"
+    },
+    {
+        "id_homework": "HW489",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 41",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2024-04-22 17:51:00",
+        "tanggal_dibuat": "2025-09-20 08:28:00"
+    },
+    {
+        "id_homework": "HW490",
+        "nama_tugas": "Struktur Data – Tugas 84",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2025-06-21 17:04:00",
+        "tanggal_dibuat": "2024-08-04 13:16:00"
+    },
+    {
+        "id_homework": "HW491",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 2",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2024-06-11 14:09:00",
+        "tanggal_dibuat": "2024-12-26 10:48:00"
+    },
+    {
+        "id_homework": "HW492",
+        "nama_tugas": "Struktur Data – Tugas 47",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2025-03-02 17:50:00",
+        "tanggal_dibuat": "2024-11-23 18:33:00"
+    },
+    {
+        "id_homework": "HW493",
+        "nama_tugas": "Sistem Operasi – Tugas 5",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2024-05-11 20:01:00",
+        "tanggal_dibuat": "2025-03-15 11:56:00"
+    },
+    {
+        "id_homework": "HW494",
+        "nama_tugas": "Keamanan Informasi – Tugas 9",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-09-19 18:00:00",
+        "tanggal_dibuat": "2025-02-07 20:06:00"
+    },
+    {
+        "id_homework": "HW495",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 5",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2025-10-05 16:39:00",
+        "tanggal_dibuat": "2025-03-07 11:06:00"
+    },
+    {
+        "id_homework": "HW496",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 71",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2025-10-10 10:21:00",
+        "tanggal_dibuat": "2024-02-07 10:26:00"
+    },
+    {
+        "id_homework": "HW497",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 16",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2023-11-09 12:17:00",
+        "tanggal_dibuat": "2024-09-28 18:19:00"
+    },
+    {
+        "id_homework": "HW498",
+        "nama_tugas": "Keamanan Informasi – Tugas 72",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2023-06-25 08:18:00",
+        "tanggal_dibuat": "2023-09-27 21:40:00"
+    },
+    {
+        "id_homework": "HW499",
+        "nama_tugas": "Sistem Operasi – Tugas 99",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2024-06-04 17:13:00",
+        "tanggal_dibuat": "2024-12-16 20:52:00"
+    },
+    {
+        "id_homework": "HW500",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 40",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2025-12-03 22:29:00",
+        "tanggal_dibuat": "2024-04-17 14:47:00"
+    },
+    {
+        "id_homework": "HW501",
+        "nama_tugas": "Pemrograman Web – Tugas 42",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2025-02-27 16:25:00",
+        "tanggal_dibuat": "2025-10-05 08:36:00"
+    },
+    {
+        "id_homework": "HW502",
+        "nama_tugas": "Sistem Operasi – Tugas 19",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2025-01-05 23:24:00",
+        "tanggal_dibuat": "2025-08-30 19:12:00"
+    },
+    {
+        "id_homework": "HW503",
+        "nama_tugas": "Keamanan Informasi – Tugas 85",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2023-05-22 20:00:00",
+        "tanggal_dibuat": "2025-04-15 14:36:00"
+    },
+    {
+        "id_homework": "HW504",
+        "nama_tugas": "Keamanan Informasi – Tugas 7",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-10-26 21:28:00",
+        "tanggal_dibuat": "2025-08-21 09:47:00"
+    },
+    {
+        "id_homework": "HW505",
+        "nama_tugas": "Pemrograman Web – Tugas 4",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2025-05-19 08:19:00",
+        "tanggal_dibuat": "2023-06-02 20:54:00"
+    },
+    {
+        "id_homework": "HW506",
+        "nama_tugas": "Basis Data – Tugas 4",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2024-08-02 17:25:00",
+        "tanggal_dibuat": "2023-10-10 21:11:00"
+    },
+    {
+        "id_homework": "HW507",
+        "nama_tugas": "Basis Data – Tugas 44",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2024-11-15 14:34:00",
+        "tanggal_dibuat": "2025-09-24 19:01:00"
+    },
+    {
+        "id_homework": "HW508",
+        "nama_tugas": "Basis Data – Tugas 81",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2024-02-12 19:07:00",
+        "tanggal_dibuat": "2024-12-14 07:14:00"
+    },
+    {
+        "id_homework": "HW509",
+        "nama_tugas": "Keamanan Informasi – Tugas 52",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2025-03-28 08:55:00",
+        "tanggal_dibuat": "2024-07-25 13:09:00"
+    },
+    {
+        "id_homework": "HW510",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 67",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2025-08-02 21:11:00",
+        "tanggal_dibuat": "2024-01-11 14:11:00"
+    },
+    {
+        "id_homework": "HW511",
+        "nama_tugas": "Sistem Operasi – Tugas 10",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2023-11-07 23:54:00",
+        "tanggal_dibuat": "2025-08-18 14:42:00"
+    },
+    {
+        "id_homework": "HW512",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 7",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2024-05-23 18:07:00",
+        "tanggal_dibuat": "2024-04-28 15:26:00"
+    },
+    {
+        "id_homework": "HW513",
+        "nama_tugas": "Basis Data – Tugas 11",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2024-01-14 22:32:00",
+        "tanggal_dibuat": "2025-06-02 22:53:00"
+    },
+    {
+        "id_homework": "HW514",
+        "nama_tugas": "Basis Data – Tugas 63",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2023-08-08 15:18:00",
+        "tanggal_dibuat": "2024-05-11 19:40:00"
+    },
+    {
+        "id_homework": "HW515",
+        "nama_tugas": "Sistem Operasi – Tugas 59",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-11-27 17:45:00",
+        "tanggal_dibuat": "2025-12-12 18:06:00"
+    },
+    {
+        "id_homework": "HW516",
+        "nama_tugas": "Basis Data – Tugas 54",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2023-04-28 16:29:00",
+        "tanggal_dibuat": "2024-04-21 12:39:00"
+    },
+    {
+        "id_homework": "HW517",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 45",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2025-05-18 12:15:00",
+        "tanggal_dibuat": "2025-05-12 10:38:00"
+    },
+    {
+        "id_homework": "HW518",
+        "nama_tugas": "Jaringan Komputer – Tugas 14",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2023-06-01 09:26:00",
+        "tanggal_dibuat": "2023-12-01 16:51:00"
+    },
+    {
+        "id_homework": "HW519",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 54",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2024-05-08 09:31:00",
+        "tanggal_dibuat": "2024-05-10 10:15:00"
+    },
+    {
+        "id_homework": "HW520",
+        "nama_tugas": "Basis Data – Tugas 68",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-02-27 12:44:00",
+        "tanggal_dibuat": "2024-02-24 20:35:00"
+    },
+    {
+        "id_homework": "HW521",
+        "nama_tugas": "Pemrograman Mobile – Tugas 94",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2024-12-29 10:36:00",
+        "tanggal_dibuat": "2024-04-20 12:19:00"
+    },
+    {
+        "id_homework": "HW522",
+        "nama_tugas": "Pemrograman Web – Tugas 86",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2023-12-01 16:32:00",
+        "tanggal_dibuat": "2024-12-07 16:28:00"
+    },
+    {
+        "id_homework": "HW523",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 78",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2024-09-20 12:39:00",
+        "tanggal_dibuat": "2025-02-14 10:30:00"
+    },
+    {
+        "id_homework": "HW524",
+        "nama_tugas": "Keamanan Informasi – Tugas 36",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2025-04-09 21:36:00",
+        "tanggal_dibuat": "2023-12-02 08:39:00"
+    },
+    {
+        "id_homework": "HW525",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 97",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2023-10-18 16:26:00",
+        "tanggal_dibuat": "2024-12-25 12:06:00"
+    },
+    {
+        "id_homework": "HW526",
+        "nama_tugas": "Keamanan Informasi – Tugas 11",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-07-10 23:14:00",
+        "tanggal_dibuat": "2024-07-30 14:01:00"
+    },
+    {
+        "id_homework": "HW527",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 7",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2023-07-20 08:21:00",
+        "tanggal_dibuat": "2025-10-14 20:45:00"
+    },
+    {
+        "id_homework": "HW528",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 75",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2025-11-25 14:49:00",
+        "tanggal_dibuat": "2024-07-11 21:00:00"
+    },
+    {
+        "id_homework": "HW529",
+        "nama_tugas": "Basis Data – Tugas 54",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2024-05-31 08:23:00",
+        "tanggal_dibuat": "2024-09-13 20:46:00"
+    },
+    {
+        "id_homework": "HW530",
+        "nama_tugas": "Sistem Operasi – Tugas 64",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2024-09-12 08:19:00",
+        "tanggal_dibuat": "2023-04-08 13:46:00"
+    },
+    {
+        "id_homework": "HW531",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 84",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2023-05-27 20:55:00",
+        "tanggal_dibuat": "2024-11-28 07:05:00"
+    },
+    {
+        "id_homework": "HW532",
+        "nama_tugas": "Keamanan Informasi – Tugas 82",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-06-15 18:13:00",
+        "tanggal_dibuat": "2024-04-05 19:19:00"
+    },
+    {
+        "id_homework": "HW533",
+        "nama_tugas": "Basis Data – Tugas 64",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2025-09-05 23:37:00",
+        "tanggal_dibuat": "2023-12-08 16:32:00"
+    },
+    {
+        "id_homework": "HW534",
+        "nama_tugas": "Keamanan Informasi – Tugas 16",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-10-04 15:44:00",
+        "tanggal_dibuat": "2024-10-22 10:33:00"
+    },
+    {
+        "id_homework": "HW535",
+        "nama_tugas": "Pemrograman Mobile – Tugas 6",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2025-11-30 21:36:00",
+        "tanggal_dibuat": "2023-04-06 19:31:00"
+    },
+    {
+        "id_homework": "HW536",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 51",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2023-04-07 19:45:00",
+        "tanggal_dibuat": "2023-07-02 22:18:00"
+    },
+    {
+        "id_homework": "HW537",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 21",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2024-09-26 19:55:00",
+        "tanggal_dibuat": "2023-06-16 11:04:00"
+    },
+    {
+        "id_homework": "HW538",
+        "nama_tugas": "Basis Data – Tugas 74",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2023-12-26 20:46:00",
+        "tanggal_dibuat": "2024-09-28 12:36:00"
+    },
+    {
+        "id_homework": "HW539",
+        "nama_tugas": "Sistem Operasi – Tugas 80",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-06-06 11:07:00",
+        "tanggal_dibuat": "2023-06-05 19:31:00"
+    },
+    {
+        "id_homework": "HW540",
+        "nama_tugas": "Jaringan Komputer – Tugas 43",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2023-10-24 11:37:00",
+        "tanggal_dibuat": "2024-06-09 16:16:00"
+    },
+    {
+        "id_homework": "HW541",
+        "nama_tugas": "Pemrograman Mobile – Tugas 57",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2025-12-08 11:55:00",
+        "tanggal_dibuat": "2023-03-01 09:48:00"
+    },
+    {
+        "id_homework": "HW542",
+        "nama_tugas": "Pemrograman Web – Tugas 88",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2025-08-20 19:33:00",
+        "tanggal_dibuat": "2025-07-27 11:14:00"
+    },
+    {
+        "id_homework": "HW543",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 5",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2024-02-27 17:10:00",
+        "tanggal_dibuat": "2023-09-26 12:29:00"
+    },
+    {
+        "id_homework": "HW544",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 76",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2025-01-28 13:57:00",
+        "tanggal_dibuat": "2025-12-10 16:19:00"
+    },
+    {
+        "id_homework": "HW545",
+        "nama_tugas": "Jaringan Komputer – Tugas 7",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2024-01-06 10:10:00",
+        "tanggal_dibuat": "2023-11-28 11:14:00"
+    },
+    {
+        "id_homework": "HW546",
+        "nama_tugas": "Pemrograman Web – Tugas 95",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2025-10-20 09:32:00",
+        "tanggal_dibuat": "2023-05-24 13:38:00"
+    },
+    {
+        "id_homework": "HW547",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 82",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2024-08-22 18:12:00",
+        "tanggal_dibuat": "2024-02-21 11:16:00"
+    },
+    {
+        "id_homework": "HW548",
+        "nama_tugas": "Jaringan Komputer – Tugas 90",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2023-10-26 09:17:00",
+        "tanggal_dibuat": "2023-02-05 21:08:00"
+    },
+    {
+        "id_homework": "HW549",
+        "nama_tugas": "Sistem Operasi – Tugas 76",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2025-12-09 13:58:00",
+        "tanggal_dibuat": "2024-03-03 07:29:00"
+    },
+    {
+        "id_homework": "HW550",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 72",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2025-10-22 13:05:00",
+        "tanggal_dibuat": "2025-02-12 17:36:00"
+    },
+    {
+        "id_homework": "HW551",
+        "nama_tugas": "Pemrograman Web – Tugas 23",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2025-12-25 20:19:00",
+        "tanggal_dibuat": "2025-04-18 11:14:00"
+    },
+    {
+        "id_homework": "HW552",
+        "nama_tugas": "Pemrograman Web – Tugas 88",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2024-08-29 19:54:00",
+        "tanggal_dibuat": "2025-08-28 20:59:00"
+    },
+    {
+        "id_homework": "HW553",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 48",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2023-09-02 11:18:00",
+        "tanggal_dibuat": "2024-11-13 08:47:00"
+    },
+    {
+        "id_homework": "HW554",
+        "nama_tugas": "Jaringan Komputer – Tugas 9",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2025-01-08 22:39:00",
+        "tanggal_dibuat": "2024-01-26 07:55:00"
+    },
+    {
+        "id_homework": "HW555",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 88",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2024-09-24 13:50:00",
+        "tanggal_dibuat": "2023-11-17 11:36:00"
+    },
+    {
+        "id_homework": "HW556",
+        "nama_tugas": "Pemrograman Mobile – Tugas 45",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2023-11-29 16:26:00",
+        "tanggal_dibuat": "2025-07-29 12:10:00"
+    },
+    {
+        "id_homework": "HW557",
+        "nama_tugas": "Pemrograman Web – Tugas 65",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2025-05-15 19:00:00",
+        "tanggal_dibuat": "2023-08-04 19:43:00"
+    },
+    {
+        "id_homework": "HW558",
+        "nama_tugas": "Keamanan Informasi – Tugas 74",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2024-08-12 11:26:00",
+        "tanggal_dibuat": "2024-03-25 18:57:00"
+    },
+    {
+        "id_homework": "HW559",
+        "nama_tugas": "Sistem Operasi – Tugas 46",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-11-27 09:38:00",
+        "tanggal_dibuat": "2024-02-19 07:52:00"
+    },
+    {
+        "id_homework": "HW560",
+        "nama_tugas": "Jaringan Komputer – Tugas 67",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2023-02-16 20:24:00",
+        "tanggal_dibuat": "2024-03-13 09:08:00"
+    },
+    {
+        "id_homework": "HW561",
+        "nama_tugas": "Pemrograman Mobile – Tugas 37",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2023-05-12 19:54:00",
+        "tanggal_dibuat": "2024-01-20 18:52:00"
+    },
+    {
+        "id_homework": "HW562",
+        "nama_tugas": "Jaringan Komputer – Tugas 14",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2023-10-17 20:55:00",
+        "tanggal_dibuat": "2025-09-20 14:28:00"
+    },
+    {
+        "id_homework": "HW563",
+        "nama_tugas": "Sistem Operasi – Tugas 36",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-05-19 08:12:00",
+        "tanggal_dibuat": "2025-04-05 20:07:00"
+    },
+    {
+        "id_homework": "HW564",
+        "nama_tugas": "Pemrograman Mobile – Tugas 33",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2024-03-07 12:04:00",
+        "tanggal_dibuat": "2024-01-14 19:54:00"
+    },
+    {
+        "id_homework": "HW565",
+        "nama_tugas": "Keamanan Informasi – Tugas 100",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2023-10-11 08:50:00",
+        "tanggal_dibuat": "2024-07-26 11:53:00"
+    },
+    {
+        "id_homework": "HW566",
+        "nama_tugas": "Jaringan Komputer – Tugas 31",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2024-07-03 13:07:00",
+        "tanggal_dibuat": "2023-04-30 11:45:00"
+    },
+    {
+        "id_homework": "HW567",
+        "nama_tugas": "Jaringan Komputer – Tugas 57",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2023-09-09 12:14:00",
+        "tanggal_dibuat": "2024-08-01 10:19:00"
+    },
+    {
+        "id_homework": "HW568",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 76",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2025-06-19 23:43:00",
+        "tanggal_dibuat": "2023-01-24 10:19:00"
+    },
+    {
+        "id_homework": "HW569",
+        "nama_tugas": "Jaringan Komputer – Tugas 95",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2023-10-04 17:57:00",
+        "tanggal_dibuat": "2023-04-10 14:46:00"
+    },
+    {
+        "id_homework": "HW570",
+        "nama_tugas": "Pemrograman Web – Tugas 85",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2023-06-08 14:39:00",
+        "tanggal_dibuat": "2024-07-01 10:23:00"
+    },
+    {
+        "id_homework": "HW571",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 85",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2025-06-24 13:37:00",
+        "tanggal_dibuat": "2024-11-05 08:30:00"
+    },
+    {
+        "id_homework": "HW572",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 17",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2025-05-16 09:24:00",
+        "tanggal_dibuat": "2023-07-01 16:32:00"
+    },
+    {
+        "id_homework": "HW573",
+        "nama_tugas": "Struktur Data – Tugas 87",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2025-02-08 23:57:00",
+        "tanggal_dibuat": "2025-04-28 13:15:00"
+    },
+    {
+        "id_homework": "HW574",
+        "nama_tugas": "Sistem Operasi – Tugas 56",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2025-07-13 17:30:00",
+        "tanggal_dibuat": "2025-05-04 09:45:00"
+    },
+    {
+        "id_homework": "HW575",
+        "nama_tugas": "Sistem Operasi – Tugas 19",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-02-15 11:44:00",
+        "tanggal_dibuat": "2024-07-23 22:14:00"
+    },
+    {
+        "id_homework": "HW576",
+        "nama_tugas": "Keamanan Informasi – Tugas 46",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2024-01-27 23:44:00",
+        "tanggal_dibuat": "2025-04-05 10:20:00"
+    },
+    {
+        "id_homework": "HW577",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 22",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2024-08-29 17:09:00",
+        "tanggal_dibuat": "2024-09-11 21:54:00"
+    },
+    {
+        "id_homework": "HW578",
+        "nama_tugas": "Pemrograman Web – Tugas 78",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2025-12-29 18:54:00",
+        "tanggal_dibuat": "2024-04-25 19:25:00"
+    },
+    {
+        "id_homework": "HW579",
+        "nama_tugas": "Sistem Operasi – Tugas 94",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2023-09-15 17:24:00",
+        "tanggal_dibuat": "2025-04-23 07:11:00"
+    },
+    {
+        "id_homework": "HW580",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 30",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2023-07-11 15:23:00",
+        "tanggal_dibuat": "2023-02-13 13:50:00"
+    },
+    {
+        "id_homework": "HW581",
+        "nama_tugas": "Basis Data – Tugas 97",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2023-09-26 15:59:00",
+        "tanggal_dibuat": "2024-01-30 20:10:00"
+    },
+    {
+        "id_homework": "HW582",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 85",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2023-06-20 23:35:00",
+        "tanggal_dibuat": "2023-12-20 20:43:00"
+    },
+    {
+        "id_homework": "HW583",
+        "nama_tugas": "Pemrograman Mobile – Tugas 85",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2023-08-20 09:38:00",
+        "tanggal_dibuat": "2023-04-18 07:55:00"
+    },
+    {
+        "id_homework": "HW584",
+        "nama_tugas": "Jaringan Komputer – Tugas 78",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2025-04-03 09:18:00",
+        "tanggal_dibuat": "2025-04-30 17:12:00"
+    },
+    {
+        "id_homework": "HW585",
+        "nama_tugas": "Keamanan Informasi – Tugas 83",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-07-16 15:38:00",
+        "tanggal_dibuat": "2024-11-25 21:50:00"
+    },
+    {
+        "id_homework": "HW586",
+        "nama_tugas": "Keamanan Informasi – Tugas 50",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2023-06-10 11:13:00",
+        "tanggal_dibuat": "2025-08-07 08:52:00"
+    },
+    {
+        "id_homework": "HW587",
+        "nama_tugas": "Jaringan Komputer – Tugas 76",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2025-10-18 11:58:00",
+        "tanggal_dibuat": "2025-12-09 18:47:00"
+    },
+    {
+        "id_homework": "HW588",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 63",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2025-07-06 12:39:00",
+        "tanggal_dibuat": "2025-10-14 14:42:00"
+    },
+    {
+        "id_homework": "HW589",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 35",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2023-06-18 09:13:00",
+        "tanggal_dibuat": "2024-04-28 22:22:00"
+    },
+    {
+        "id_homework": "HW590",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 4",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2024-10-10 17:36:00",
+        "tanggal_dibuat": "2025-06-27 07:12:00"
+    },
+    {
+        "id_homework": "HW591",
+        "nama_tugas": "Jaringan Komputer – Tugas 14",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2023-07-26 15:37:00",
+        "tanggal_dibuat": "2025-01-04 16:47:00"
+    },
+    {
+        "id_homework": "HW592",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 16",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2024-01-12 09:13:00",
+        "tanggal_dibuat": "2024-09-04 15:34:00"
+    },
+    {
+        "id_homework": "HW593",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 61",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2024-11-29 16:37:00",
+        "tanggal_dibuat": "2023-03-01 11:15:00"
+    },
+    {
+        "id_homework": "HW594",
+        "nama_tugas": "Pemrograman Mobile – Tugas 91",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2025-01-12 17:39:00",
+        "tanggal_dibuat": "2024-09-10 15:18:00"
+    },
+    {
+        "id_homework": "HW595",
+        "nama_tugas": "Basis Data – Tugas 52",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2024-08-06 12:56:00",
+        "tanggal_dibuat": "2025-10-04 20:18:00"
+    },
+    {
+        "id_homework": "HW596",
+        "nama_tugas": "Basis Data – Tugas 36",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2024-08-11 11:08:00",
+        "tanggal_dibuat": "2025-06-14 15:08:00"
+    },
+    {
+        "id_homework": "HW597",
+        "nama_tugas": "Basis Data – Tugas 65",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2024-12-12 18:58:00",
+        "tanggal_dibuat": "2025-11-11 09:01:00"
+    },
+    {
+        "id_homework": "HW598",
+        "nama_tugas": "Struktur Data – Tugas 49",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2023-06-29 23:16:00",
+        "tanggal_dibuat": "2024-10-28 14:25:00"
+    },
+    {
+        "id_homework": "HW599",
+        "nama_tugas": "Pemrograman Mobile – Tugas 95",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2025-02-10 17:35:00",
+        "tanggal_dibuat": "2024-06-15 11:24:00"
+    },
+    {
+        "id_homework": "HW600",
+        "nama_tugas": "Struktur Data – Tugas 92",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-04-18 15:13:00",
+        "tanggal_dibuat": "2024-04-01 17:12:00"
+    },
+    {
+        "id_homework": "HW601",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 98",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2023-06-07 10:01:00",
+        "tanggal_dibuat": "2024-10-06 13:43:00"
+    },
+    {
+        "id_homework": "HW602",
+        "nama_tugas": "Pemrograman Mobile – Tugas 47",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2025-10-31 14:36:00",
+        "tanggal_dibuat": "2023-01-15 15:09:00"
+    },
+    {
+        "id_homework": "HW603",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 45",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2024-03-03 08:44:00",
+        "tanggal_dibuat": "2023-12-10 22:09:00"
+    },
+    {
+        "id_homework": "HW604",
+        "nama_tugas": "Pemrograman Mobile – Tugas 57",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2025-07-02 12:19:00",
+        "tanggal_dibuat": "2023-02-21 07:19:00"
+    },
+    {
+        "id_homework": "HW605",
+        "nama_tugas": "Jaringan Komputer – Tugas 76",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2025-09-11 22:54:00",
+        "tanggal_dibuat": "2025-07-12 19:10:00"
+    },
+    {
+        "id_homework": "HW606",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 52",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2025-06-01 11:01:00",
+        "tanggal_dibuat": "2024-11-10 12:21:00"
+    },
+    {
+        "id_homework": "HW607",
+        "nama_tugas": "Struktur Data – Tugas 56",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2023-09-25 19:25:00",
+        "tanggal_dibuat": "2025-07-20 22:43:00"
+    },
+    {
+        "id_homework": "HW608",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 25",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2024-08-04 14:33:00",
+        "tanggal_dibuat": "2024-10-18 07:21:00"
+    },
+    {
+        "id_homework": "HW609",
+        "nama_tugas": "Pemrograman Mobile – Tugas 2",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2023-03-25 17:44:00",
+        "tanggal_dibuat": "2025-01-27 08:57:00"
+    },
+    {
+        "id_homework": "HW610",
+        "nama_tugas": "Jaringan Komputer – Tugas 98",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2023-08-21 08:06:00",
+        "tanggal_dibuat": "2024-11-19 22:58:00"
+    },
+    {
+        "id_homework": "HW611",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 83",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2024-09-28 18:46:00",
+        "tanggal_dibuat": "2023-02-24 13:28:00"
+    },
+    {
+        "id_homework": "HW612",
+        "nama_tugas": "Keamanan Informasi – Tugas 48",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2023-11-03 09:35:00",
+        "tanggal_dibuat": "2023-05-09 19:05:00"
+    },
+    {
+        "id_homework": "HW613",
+        "nama_tugas": "Pemrograman Web – Tugas 52",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2024-04-21 08:56:00",
+        "tanggal_dibuat": "2024-10-19 11:43:00"
+    },
+    {
+        "id_homework": "HW614",
+        "nama_tugas": "Jaringan Komputer – Tugas 89",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2024-05-19 21:31:00",
+        "tanggal_dibuat": "2025-05-09 21:46:00"
+    },
+    {
+        "id_homework": "HW615",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 98",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2023-07-26 09:51:00",
+        "tanggal_dibuat": "2025-04-04 21:49:00"
+    },
+    {
+        "id_homework": "HW616",
+        "nama_tugas": "Keamanan Informasi – Tugas 67",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2023-08-18 18:33:00",
+        "tanggal_dibuat": "2025-04-25 13:38:00"
+    },
+    {
+        "id_homework": "HW617",
+        "nama_tugas": "Jaringan Komputer – Tugas 48",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2025-07-03 20:23:00",
+        "tanggal_dibuat": "2023-12-03 17:10:00"
+    },
+    {
+        "id_homework": "HW618",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 60",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2023-12-13 21:55:00",
+        "tanggal_dibuat": "2024-05-30 19:15:00"
+    },
+    {
+        "id_homework": "HW619",
+        "nama_tugas": "Jaringan Komputer – Tugas 17",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2024-08-13 10:20:00",
+        "tanggal_dibuat": "2023-11-15 19:54:00"
+    },
+    {
+        "id_homework": "HW620",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 45",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2025-10-17 17:13:00",
+        "tanggal_dibuat": "2023-06-23 15:18:00"
+    },
+    {
+        "id_homework": "HW621",
+        "nama_tugas": "Pemrograman Mobile – Tugas 86",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2025-02-04 14:08:00",
+        "tanggal_dibuat": "2024-08-11 09:25:00"
+    },
+    {
+        "id_homework": "HW622",
+        "nama_tugas": "Sistem Operasi – Tugas 32",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-03-06 09:47:00",
+        "tanggal_dibuat": "2024-01-15 13:23:00"
+    },
+    {
+        "id_homework": "HW623",
+        "nama_tugas": "Sistem Operasi – Tugas 2",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2023-01-13 15:17:00",
+        "tanggal_dibuat": "2023-06-29 22:27:00"
+    },
+    {
+        "id_homework": "HW624",
+        "nama_tugas": "Keamanan Informasi – Tugas 81",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-08-03 20:00:00",
+        "tanggal_dibuat": "2024-09-28 10:09:00"
+    },
+    {
+        "id_homework": "HW625",
+        "nama_tugas": "Jaringan Komputer – Tugas 77",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2024-03-03 14:36:00",
+        "tanggal_dibuat": "2025-08-30 10:44:00"
+    },
+    {
+        "id_homework": "HW626",
+        "nama_tugas": "Struktur Data – Tugas 44",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2025-08-16 11:45:00",
+        "tanggal_dibuat": "2023-11-22 19:46:00"
+    },
+    {
+        "id_homework": "HW627",
+        "nama_tugas": "Pemrograman Mobile – Tugas 86",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2025-01-30 09:54:00",
+        "tanggal_dibuat": "2023-01-09 13:18:00"
+    },
+    {
+        "id_homework": "HW628",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 36",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2023-07-23 14:44:00",
+        "tanggal_dibuat": "2025-03-07 11:29:00"
+    },
+    {
+        "id_homework": "HW629",
+        "nama_tugas": "Keamanan Informasi – Tugas 68",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2024-03-31 17:27:00",
+        "tanggal_dibuat": "2025-05-14 14:56:00"
+    },
+    {
+        "id_homework": "HW630",
+        "nama_tugas": "Jaringan Komputer – Tugas 96",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2025-05-27 13:07:00",
+        "tanggal_dibuat": "2024-06-09 09:25:00"
+    },
+    {
+        "id_homework": "HW631",
+        "nama_tugas": "Sistem Operasi – Tugas 11",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-08-04 15:15:00",
+        "tanggal_dibuat": "2024-02-20 14:03:00"
+    },
+    {
+        "id_homework": "HW632",
+        "nama_tugas": "Struktur Data – Tugas 40",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2023-06-21 20:05:00",
+        "tanggal_dibuat": "2025-10-20 22:14:00"
+    },
+    {
+        "id_homework": "HW633",
+        "nama_tugas": "Pemrograman Mobile – Tugas 11",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2025-10-01 15:31:00",
+        "tanggal_dibuat": "2025-12-20 22:40:00"
+    },
+    {
+        "id_homework": "HW634",
+        "nama_tugas": "Sistem Operasi – Tugas 3",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2023-01-17 12:38:00",
+        "tanggal_dibuat": "2023-04-03 19:56:00"
+    },
+    {
+        "id_homework": "HW635",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 32",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2025-09-05 16:33:00",
+        "tanggal_dibuat": "2025-12-24 21:04:00"
+    },
+    {
+        "id_homework": "HW636",
+        "nama_tugas": "Pemrograman Web – Tugas 54",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2025-11-11 20:56:00",
+        "tanggal_dibuat": "2025-08-05 11:30:00"
+    },
+    {
+        "id_homework": "HW637",
+        "nama_tugas": "Pemrograman Mobile – Tugas 53",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Selesai",
+        "deadline": "2024-06-28 09:32:00",
+        "tanggal_dibuat": "2025-05-04 11:02:00"
+    },
+    {
+        "id_homework": "HW638",
+        "nama_tugas": "Sistem Operasi – Tugas 41",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2025-02-24 13:56:00",
+        "tanggal_dibuat": "2023-01-22 15:36:00"
+    },
+    {
+        "id_homework": "HW639",
+        "nama_tugas": "Jaringan Komputer – Tugas 67",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2024-09-01 10:48:00",
+        "tanggal_dibuat": "2024-03-26 08:03:00"
+    },
+    {
+        "id_homework": "HW640",
+        "nama_tugas": "Pemrograman Mobile – Tugas 46",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2024-04-03 13:46:00",
+        "tanggal_dibuat": "2024-07-16 12:29:00"
+    },
+    {
+        "id_homework": "HW641",
+        "nama_tugas": "Pemrograman Web – Tugas 14",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2025-09-23 15:58:00",
+        "tanggal_dibuat": "2024-03-23 18:00:00"
+    },
+    {
+        "id_homework": "HW642",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 1",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2023-11-14 19:51:00",
+        "tanggal_dibuat": "2025-03-07 20:03:00"
+    },
+    {
+        "id_homework": "HW643",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 52",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2025-11-17 12:09:00",
+        "tanggal_dibuat": "2024-02-17 19:36:00"
+    },
+    {
+        "id_homework": "HW644",
+        "nama_tugas": "Basis Data – Tugas 51",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-05-28 17:04:00",
+        "tanggal_dibuat": "2025-02-24 14:03:00"
+    },
+    {
+        "id_homework": "HW645",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 80",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2023-02-01 11:06:00",
+        "tanggal_dibuat": "2023-02-27 13:36:00"
+    },
+    {
+        "id_homework": "HW646",
+        "nama_tugas": "Pemrograman Web – Tugas 60",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2023-07-18 21:40:00",
+        "tanggal_dibuat": "2024-05-18 19:07:00"
+    },
+    {
+        "id_homework": "HW647",
+        "nama_tugas": "Keamanan Informasi – Tugas 58",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2024-12-05 14:17:00",
+        "tanggal_dibuat": "2023-09-23 14:27:00"
+    },
+    {
+        "id_homework": "HW648",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 88",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2023-10-01 11:06:00",
+        "tanggal_dibuat": "2023-01-18 12:49:00"
+    },
+    {
+        "id_homework": "HW649",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 25",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2023-03-27 09:01:00",
+        "tanggal_dibuat": "2024-05-31 17:29:00"
+    },
+    {
+        "id_homework": "HW650",
+        "nama_tugas": "Struktur Data – Tugas 83",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Selesai",
+        "deadline": "2025-07-14 08:54:00",
+        "tanggal_dibuat": "2023-03-10 20:30:00"
+    },
+    {
+        "id_homework": "HW651",
+        "nama_tugas": "Pemrograman Web – Tugas 48",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2025-01-27 08:26:00",
+        "tanggal_dibuat": "2023-04-23 12:18:00"
+    },
+    {
+        "id_homework": "HW652",
+        "nama_tugas": "Pemrograman Web – Tugas 57",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2025-06-17 12:50:00",
+        "tanggal_dibuat": "2025-09-06 21:47:00"
+    },
+    {
+        "id_homework": "HW653",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 11",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2023-08-29 18:35:00",
+        "tanggal_dibuat": "2024-10-03 12:39:00"
+    },
+    {
+        "id_homework": "HW654",
+        "nama_tugas": "Jaringan Komputer – Tugas 67",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2025-09-05 13:22:00",
+        "tanggal_dibuat": "2024-12-18 12:48:00"
+    },
+    {
+        "id_homework": "HW655",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 30",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2025-11-12 20:23:00",
+        "tanggal_dibuat": "2024-03-27 19:24:00"
+    },
+    {
+        "id_homework": "HW656",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 89",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2025-10-02 21:40:00",
+        "tanggal_dibuat": "2023-05-07 17:15:00"
+    },
+    {
+        "id_homework": "HW657",
+        "nama_tugas": "Jaringan Komputer – Tugas 44",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2025-09-18 11:18:00",
+        "tanggal_dibuat": "2025-08-03 08:37:00"
+    },
+    {
+        "id_homework": "HW658",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 92",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2025-01-11 09:58:00",
+        "tanggal_dibuat": "2024-07-10 18:32:00"
+    },
+    {
+        "id_homework": "HW659",
+        "nama_tugas": "Basis Data – Tugas 42",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2025-09-24 17:49:00",
+        "tanggal_dibuat": "2025-01-21 22:08:00"
+    },
+    {
+        "id_homework": "HW660",
+        "nama_tugas": "Basis Data – Tugas 14",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2024-05-02 21:22:00",
+        "tanggal_dibuat": "2023-08-25 20:57:00"
+    },
+    {
+        "id_homework": "HW661",
+        "nama_tugas": "Jaringan Komputer – Tugas 38",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2025-04-13 09:10:00",
+        "tanggal_dibuat": "2023-10-04 11:02:00"
+    },
+    {
+        "id_homework": "HW662",
+        "nama_tugas": "Jaringan Komputer – Tugas 99",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2024-04-19 19:02:00",
+        "tanggal_dibuat": "2025-11-03 16:33:00"
+    },
+    {
+        "id_homework": "HW663",
+        "nama_tugas": "Pemrograman Mobile – Tugas 18",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2025-03-09 08:26:00",
+        "tanggal_dibuat": "2025-01-18 07:48:00"
+    },
+    {
+        "id_homework": "HW664",
+        "nama_tugas": "Struktur Data – Tugas 6",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-03-26 15:58:00",
+        "tanggal_dibuat": "2023-01-13 19:02:00"
+    },
+    {
+        "id_homework": "HW665",
+        "nama_tugas": "Jaringan Komputer – Tugas 37",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2024-05-03 18:52:00",
+        "tanggal_dibuat": "2023-09-24 15:56:00"
+    },
+    {
+        "id_homework": "HW666",
+        "nama_tugas": "Jaringan Komputer – Tugas 38",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2023-08-28 12:54:00",
+        "tanggal_dibuat": "2024-02-18 21:30:00"
+    },
+    {
+        "id_homework": "HW667",
+        "nama_tugas": "Jaringan Komputer – Tugas 28",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2025-08-01 17:00:00",
+        "tanggal_dibuat": "2024-04-25 14:17:00"
+    },
+    {
+        "id_homework": "HW668",
+        "nama_tugas": "Pemrograman Mobile – Tugas 99",
+        "mata_pelajaran": "Pemrograman Mobile",
+        "status": "Belum Selesai",
+        "deadline": "2023-06-23 12:50:00",
+        "tanggal_dibuat": "2023-03-25 17:11:00"
+    },
+    {
+        "id_homework": "HW669",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 100",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Selesai",
+        "deadline": "2024-05-28 16:30:00",
+        "tanggal_dibuat": "2023-01-10 22:58:00"
+    },
+    {
+        "id_homework": "HW670",
+        "nama_tugas": "Pemrograman Web – Tugas 93",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2025-08-23 23:56:00",
+        "tanggal_dibuat": "2024-12-05 15:53:00"
+    },
+    {
+        "id_homework": "HW671",
+        "nama_tugas": "Keamanan Informasi – Tugas 30",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2023-04-01 09:16:00",
+        "tanggal_dibuat": "2025-08-02 12:04:00"
+    },
+    {
+        "id_homework": "HW672",
+        "nama_tugas": "Struktur Data – Tugas 26",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2024-12-29 22:40:00",
+        "tanggal_dibuat": "2025-02-14 13:58:00"
+    },
+    {
+        "id_homework": "HW673",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 37",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Belum Selesai",
+        "deadline": "2025-07-27 22:42:00",
+        "tanggal_dibuat": "2024-12-25 16:27:00"
+    },
+    {
+        "id_homework": "HW674",
+        "nama_tugas": "Pemrograman Web – Tugas 99",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2025-08-03 13:59:00",
+        "tanggal_dibuat": "2024-02-13 15:28:00"
+    },
+    {
+        "id_homework": "HW675",
+        "nama_tugas": "Pemrograman Web – Tugas 39",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2023-05-30 15:40:00",
+        "tanggal_dibuat": "2025-06-11 10:56:00"
+    },
+    {
+        "id_homework": "HW676",
+        "nama_tugas": "Jaringan Komputer – Tugas 3",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Belum Selesai",
+        "deadline": "2024-05-31 21:55:00",
+        "tanggal_dibuat": "2023-05-10 22:55:00"
+    },
+    {
+        "id_homework": "HW677",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 46",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2025-06-12 10:52:00",
+        "tanggal_dibuat": "2025-07-21 21:20:00"
+    },
+    {
+        "id_homework": "HW678",
+        "nama_tugas": "Jaringan Komputer – Tugas 15",
+        "mata_pelajaran": "Jaringan Komputer",
+        "status": "Selesai",
+        "deadline": "2025-11-25 21:23:00",
+        "tanggal_dibuat": "2023-12-18 08:45:00"
+    },
+    {
+        "id_homework": "HW679",
+        "nama_tugas": "Sistem Operasi – Tugas 74",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2023-09-22 17:51:00",
+        "tanggal_dibuat": "2025-03-02 13:32:00"
+    },
+    {
+        "id_homework": "HW680",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 35",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Belum Selesai",
+        "deadline": "2025-07-08 18:35:00",
+        "tanggal_dibuat": "2025-08-11 22:11:00"
+    },
+    {
+        "id_homework": "HW681",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 13",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2023-02-23 13:46:00",
+        "tanggal_dibuat": "2023-07-03 10:52:00"
+    },
+    {
+        "id_homework": "HW682",
+        "nama_tugas": "Pemrograman Web – Tugas 71",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2024-11-11 15:26:00",
+        "tanggal_dibuat": "2025-09-29 17:44:00"
+    },
+    {
+        "id_homework": "HW683",
+        "nama_tugas": "Pemrograman Web – Tugas 12",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2023-01-17 08:55:00",
+        "tanggal_dibuat": "2023-04-20 18:42:00"
+    },
+    {
+        "id_homework": "HW684",
+        "nama_tugas": "Struktur Data – Tugas 20",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-08-26 14:04:00",
+        "tanggal_dibuat": "2025-05-14 22:11:00"
+    },
+    {
+        "id_homework": "HW685",
+        "nama_tugas": "Struktur Data – Tugas 3",
+        "mata_pelajaran": "Struktur Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-08-11 12:54:00",
+        "tanggal_dibuat": "2023-06-05 15:19:00"
+    },
+    {
+        "id_homework": "HW686",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 94",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2024-12-05 14:29:00",
+        "tanggal_dibuat": "2025-01-27 09:07:00"
+    },
+    {
+        "id_homework": "HW687",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 92",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2024-07-05 08:39:00",
+        "tanggal_dibuat": "2025-04-07 17:44:00"
+    },
+    {
+        "id_homework": "HW688",
+        "nama_tugas": "Keamanan Informasi – Tugas 24",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Selesai",
+        "deadline": "2024-06-24 12:19:00",
+        "tanggal_dibuat": "2024-06-05 14:58:00"
+    },
+    {
+        "id_homework": "HW689",
+        "nama_tugas": "Analisis Perangkat Lunak – Tugas 8",
+        "mata_pelajaran": "Analisis Perangkat Lunak",
+        "status": "Selesai",
+        "deadline": "2025-06-17 18:10:00",
+        "tanggal_dibuat": "2023-03-15 10:21:00"
+    },
+    {
+        "id_homework": "HW690",
+        "nama_tugas": "Kecerdasan Buatan – Tugas 55",
+        "mata_pelajaran": "Kecerdasan Buatan",
+        "status": "Belum Selesai",
+        "deadline": "2025-03-02 19:04:00",
+        "tanggal_dibuat": "2023-02-25 19:38:00"
+    },
+    {
+        "id_homework": "HW691",
+        "nama_tugas": "Sistem Operasi – Tugas 60",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-06-27 12:24:00",
+        "tanggal_dibuat": "2024-08-04 18:21:00"
+    },
+    {
+        "id_homework": "HW692",
+        "nama_tugas": "Pemrograman Web – Tugas 80",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Belum Selesai",
+        "deadline": "2025-01-03 14:06:00",
+        "tanggal_dibuat": "2024-04-05 14:30:00"
+    },
+    {
+        "id_homework": "HW693",
+        "nama_tugas": "Basis Data – Tugas 95",
+        "mata_pelajaran": "Basis Data",
+        "status": "Selesai",
+        "deadline": "2023-10-02 15:12:00",
+        "tanggal_dibuat": "2023-08-05 22:21:00"
+    },
+    {
+        "id_homework": "HW694",
+        "nama_tugas": "Algoritma dan Pemrograman – Tugas 55",
+        "mata_pelajaran": "Algoritma dan Pemrograman",
+        "status": "Selesai",
+        "deadline": "2025-10-22 09:04:00",
+        "tanggal_dibuat": "2025-12-06 18:34:00"
+    },
+    {
+        "id_homework": "HW695",
+        "nama_tugas": "Pemrograman Web – Tugas 83",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2023-08-05 14:05:00",
+        "tanggal_dibuat": "2024-05-31 09:53:00"
+    },
+    {
+        "id_homework": "HW696",
+        "nama_tugas": "Keamanan Informasi – Tugas 96",
+        "mata_pelajaran": "Keamanan Informasi",
+        "status": "Belum Selesai",
+        "deadline": "2025-12-22 11:16:00",
+        "tanggal_dibuat": "2023-09-03 10:12:00"
+    },
+    {
+        "id_homework": "HW697",
+        "nama_tugas": "Sistem Operasi – Tugas 100",
+        "mata_pelajaran": "Sistem Operasi",
+        "status": "Selesai",
+        "deadline": "2025-04-10 16:22:00",
+        "tanggal_dibuat": "2023-02-26 09:06:00"
+    },
+    {
+        "id_homework": "HW698",
+        "nama_tugas": "Pemrograman Web – Tugas 75",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2025-11-24 17:23:00",
+        "tanggal_dibuat": "2023-10-09 09:30:00"
+    },
+    {
+        "id_homework": "HW699",
+        "nama_tugas": "Pemrograman Web – Tugas 87",
+        "mata_pelajaran": "Pemrograman Web",
+        "status": "Selesai",
+        "deadline": "2025-09-15 22:00:00",
+        "tanggal_dibuat": "2025-12-16 13:50:00"
+    },
+    {
+        "id_homework": "HW700",
+        "nama_tugas": "Basis Data – Tugas 98",
+        "mata_pelajaran": "Basis Data",
+        "status": "Belum Selesai",
+        "deadline": "2025-10-24 15:36:00",
+        "tanggal_dibuat": "2025-04-07 10:43:00"
+    }
+]

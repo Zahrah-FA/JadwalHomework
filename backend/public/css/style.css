@@ -1,0 +1,243 @@
+/* ===== Global Styles ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #f5f5f5;
+}
+
+.card {
+  border: none;
+}
+
+.btn {
+  border-radius: 10px;
+}
+
+/* ===== Containers ===== */
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* ===== Sidebar Layout ===== */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 230px;
+  min-height: 100vh;
+  padding: 1.2rem;
+  background-color: #fff;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  position: fixed;
+}
+
+.sidebar-logo {
+  width: 100%;
+  max-width: 120px;
+  height: auto;
+  object-fit: contain;
+  margin-bottom: 1.5rem;
+  display: block;
+}
+
+/* ===== Sidebar Navigation ===== */
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 0.6rem 0.9rem;
+  text-decoration: none;
+  color: #333;
+  border-radius: 8px;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.nav-item:hover {
+  background-color: #e9f0ff;
+  color: #0d6efd;
+}
+
+/* ===== Logout Button ===== */
+.logout {
+  margin-top: auto;
+  background: none;
+  border: none;
+  color: #d9534f;
+  width: 100%;
+  text-align: left;
+  padding: 0.6rem 0.9rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.logout:hover {
+  background-color: #f8d7da;
+}
+
+/* ===== Page Content ===== */
+.content {
+  margin-left: 10%;
+  padding: 2rem;
+  width: calc(100% - 250px);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 992px) {
+  .container {
+    max-width: 90%;
+  }
+
+  .sidebar {
+    width: 70px;
+    align-items: center;
+    padding: 0.8rem;
+  }
+
+  .sidebar-logo {
+    max-width: 50px;
+    margin-bottom: 1rem;
+  }
+
+  .nav-item span {
+    display: none; /* hide text on smaller screens */
+  }
+
+  .content {
+    margin-left: 80px;
+    width: calc(100% - 80px);
+    padding: 1.5rem;
+  }
+}
+
+/* ===== Small Devices (mobile) ===== */
+@media (max-width: 576px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    flex-direction: row;
+    justify-content: space-around;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .content {
+    margin: 0;
+    padding: 1rem;
+    padding-bottom: 80px; /* space for bottom nav */
+    width: 100%;
+  }
+
+  .sidebar-logo {
+    display: none; /* hide logo in bottom bar */
+  }
+
+  .nav-item {
+    justify-content: center;
+    padding: 0.5rem;
+  }
+}
+
+/* ===== Typography Adjustments ===== */
+h1.display-5 {
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.btn-lg {
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+}
+
+
+/* ===== Tugas Page Styles ===== */
+.tugas-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.tugas-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.filter-btn {
+  background-color: #eaeaea;
+  border: none;
+  border-radius: 20px;
+  padding: 0.4rem 1rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.filter-btn:hover {
+  background-color: #d0e0ff;
+}
+
+.filter-btn.active {
+  background-color: #000;
+  color: #fff;
+}
+
+.assignment-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.assignment-card {
+  background-color: #c4d2ff;
+  border-radius: 15px;
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.assignment-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.assignment-title {
+  font-weight: 600;
+}
+
+.assignment-time {
+  font-size: 0.95rem;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .filter-buttons {
+    flex-wrap: wrap;
+  }
+
+  .assignment-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* ABOUT */
+.card {
+    border-radius: 12px;
+    transition: 0.3s;
+}
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
