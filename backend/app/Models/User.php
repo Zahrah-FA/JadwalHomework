@@ -61,4 +61,9 @@ class User extends Authenticatable
         return $this->hasMany(Deadline::class);
     }
 
+    public function notifications()
+    {
+        return $this->hasMany(\App\Models\Notification::class, 'user_id');
+    }
+
 }

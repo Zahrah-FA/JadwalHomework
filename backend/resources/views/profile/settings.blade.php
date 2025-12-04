@@ -73,48 +73,21 @@
                            value="1" {{ $settings['night_reminder'] ?? false ? 'checked' : '' }}>
                 </div>
             </div>
-        </div>
 
-        <div class="card shadow-sm border-0 p-4 mb-4" style="background-color:#c9d9ff; border-radius:20px;">
-            <h5 class="fw-bold mb-3">Notification Channel</h5>
+            <hr class="my-3">
 
+            <h6 class="mb-3">Deadline Alert (Big Popup)</h6>
             <div class="d-flex justify-content-between align-items-center mb-2">
-                <div>
-                    <span>push notification</span>
-                    <p class="text-muted mb-0" style="font-size: 0.9rem;">receive notifications in the browser</p>
-                </div>
-                <div class="form-check form-switch">
-                    <input class="form-check-input" type="checkbox" role="switch" name="push_notification" 
-                           value="1" {{ $settings['push_notification'] ?? false ? 'checked' : '' }}>
-                </div>
+                <span>Show alert for tasks due within (hours)</span>
             </div>
-
-            <hr class="my-2">
-
-            <div class="d-flex justify-content-between align-items-center mb-2">
-                <div>
-                    <span>Email notification</span>
-                    <p class="text-muted mb-0" style="font-size: 0.9rem;">receive emails for important updates</p>
-                </div>
-                <div class="form-check form-switch">
-                    <input class="form-check-input" type="checkbox" role="switch" name="email_notification" 
-                           value="1" {{ $settings['email_notification'] ?? false ? 'checked' : '' }}>
-                </div>
-            </div>
-
-            <hr class="my-2">
-            
-            <div class="d-flex justify-content-between align-items-center mb-2">
-                <div>
-                    <span>ring</span>
-                    <p class="text-muted mb-0" style="font-size: 0.9rem;">play sound for notification</p>
-                </div>
-                <div class="form-check form-switch">
-                    <input class="form-check-input" type="checkbox" role="switch" name="ring_sound" 
-                           value="1" {{ $settings['ring_sound'] ?? false ? 'checked' : '' }}>
-                </div>
+            <div class="ms-3 mb-2" style="font-size: 0.9rem;">
+                <input type="number" name="deadline_alert_hours" class="form-control form-control-sm" 
+                       value="{{ $settings['deadline_alert_hours'] ?? 24 }}" min="1" max="168" style="width: 100px;">
+                <small class="text-muted">Default: 24 hours (1-168 hours)</small>
             </div>
         </div>
+
+        {{-- Notification channel removed; notifications will be handled by schedule settings with a toast/popup on profile --}}
         
         <div class="d-flex justify-content-end">
             <a href="{{ route('profile') }}" class="btn btn-secondary me-2">Cancel</a>

@@ -48,6 +48,8 @@ Route::middleware(['auth'])->group(function () {
     // PROFILE
     Route::get('/profile', [ProfileController::class, 'index'])->name('profile');
     Route::post('/profile/update', [ProfileController::class, 'updateProfile'])->name('profile.update');
+    Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
+
 });
 
 
@@ -106,6 +108,7 @@ Route::middleware(['auth'])->group(function () {
     // 6. PROFILE
     Route::get('/profile', [ProfileController::class, 'index'])->name('profile');
     Route::post('/profile/update', [ProfileController::class, 'updateProfile'])->name('profile.update');
+    Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
 
     // 7. PROFILE SETTINGS
     Route::get('/profile/settings', [ProfileController::class, 'showSettings'])->name('profile.settings');
@@ -113,6 +116,11 @@ Route::middleware(['auth'])->group(function () {
 
     // 8. NOTIFICATION HISTORY
     Route::get('/profile/notification-history', [ProfileController::class, 'showNotificationHistory'])->name('profile.notification.history');
+    Route::post('/profile/notification/{notification}/mark-read', [ProfileController::class, 'markNotificationAsRead'])->name('profile.notification.markRead');
+    Route::post('/profile/notifications/mark-all-read', [ProfileController::class, 'markAllNotificationsAsRead'])->name('profile.notification.markAllRead');
+    Route::post('/profile/notification/{notification}/delete', [ProfileController::class, 'deleteNotification'])->name('profile.notification.delete');
+    Route::post('/profile/notifications/clear-all', [ProfileController::class, 'clearAllNotifications'])->name('profile.notification.clearAll');
+    Route::post('/profile/notification/{notification}/restore', [ProfileController::class, 'restoreNotification'])->name('profile.notification.restore');
 
     
 });
